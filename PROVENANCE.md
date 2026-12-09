@@ -34,8 +34,30 @@ generator can be traced.
 | Figure 5. Unsupervised strain groups | `Figure5_unsupervised_clusters.png` | figure5_unsupervised_clusters | `scripts/figures/make_figure5_unsupervised_clusters.py` |
 | Figure 6. KG3 IR/V1 block | `Figure6_kg3_irv1_block.*` | figure3_kg3_irv1_block_submission | submission asset pack |
 | Figure 7. REC late region | `Figure7_rec_late_region.*` | figure4_rec_late_region_submission | submission asset pack |
-| Figure 8. AlphaFold 3 support layer | `Figure8_af3_firstpass.*` | figure5_af3_firstpass_submission | submission asset pack |
-| Figure 9. Route-space visualization | `Figure9_route_space.*` | figure6_route_space_submission | `scripts/figures/make_figure6_global_clusters.py` |
+| Figure 8. AlphaFold 3 support layer | `Figure8_af3_firstpass.*` | figure5_af3_firstpass_submission | `scripts/build_submission_asset_pack_2026_06_05.py`, `make_figure5` |
+| Figure 9. Route-space visualization | `Figure9_route_space.*` | figure6_route_space_submission | `scripts/figures/make_figure9_route_space.py` |
+
+
+## Figure 9 inputs and the 2026-12-09 redraw
+
+`scripts/figures/make_figure9_route_space.py` rebuilds Figure 9 from two stored
+coordinate tables, so no model or PCA has to be re-run:
+
+| File | Rows | Panel |
+|---|---|---|
+| `results/route_space_2026-06-02/route_space_pca_coordinates.tsv` | 194 | A |
+| `results/route_space_2026-06-02/route_probability_map_points.tsv` | 212 | B |
+
+Panel B's 212 rows are the 194-genome out-of-fold panel plus the 18 accessions from
+the 211-isolate update that are not exact matches to it; the two are drawn as circles
+and crosses. Panel B was relabelled on 2026-12-09. Its axes are
+`P(escape) x P(subtype is KG3)` and `P(escape) x P(subtype is not KG3)`, which sum to
+`1 - P(wild-like)`; an earlier render labelled the second axis "escape-side
+probability", which reads as though KG3 were not an escape route. The thesis caption
+always described the axes correctly, and the figure now matches it.
+
+`scripts/figures/make_figure6_global_clusters.py` produces a global-cluster figure that
+is not used in the thesis; it is kept because the global analysis cites it.
 
 ## Sections without a table
 
