@@ -171,7 +171,7 @@ def draw_probability_map(ax: plt.Axes, prob: pd.DataFrame) -> None:
     ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=8.5)
 
     ax.text(0.01, -0.145,
-            "Colour is the assigned route, position is what the model gave it. Points stack: the KG4,5/REC-like corner holds "
+            "Color is the assigned route, position is what the model gave it. Points stack: the KG4,5/REC-like corner holds "
             "%d isolates.\nX markers: 211-panel accessions that are not exact matches to the 194 OOF set."
             % int(counts.get("KG4/5/REC-like", 0)),
             transform=ax.transAxes, color="#626B76", fontsize=8.2, va="top")
