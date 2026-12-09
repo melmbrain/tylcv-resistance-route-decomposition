@@ -86,6 +86,19 @@ def route_color(route: str) -> str:
     return mapping.get(route, "#7F7F7F")
 
 
+def route_label(route: str) -> str:
+    """그림 안에 찍히는 이름. 본문 표기와 맞춘다 (코드명 노출 금지)."""
+    return {
+        "wild_like": "wild-like",
+        "KG3_like": "KG3-like",
+        "kg3_like": "KG3-like",
+        "KG46_REC_like": "KG4,5/REC-like",
+        "kg46_like": "KG4,5/REC-like",
+        "escape_unresolved": "unresolved",
+        "ambiguous": "ambiguous",
+    }.get(route, route)
+
+
 def add_panel_label(ax, label: str) -> None:
     ax.text(-0.02, 1.05, label, transform=ax.transAxes, fontsize=13, fontweight="bold", va="bottom", ha="left")
 
@@ -494,7 +507,7 @@ def make_figure3(data: dict[str, pd.DataFrame]) -> None:
     ax = axes[1, 0]
     anchor_neg = kg3_anchor_route[kg3_anchor_route["anchor_pair_positive"] == 0]
     route_counts_neg = anchor_neg["route_call_locked_default"].value_counts().reindex(["KG3_like", "KG46_REC_like", "wild_like", "escape_unresolved"], fill_value=0)
-    ax.bar(route_counts_neg.index, route_counts_neg.values, color=[route_color("KG3_like"), route_color("KG46_REC_like"), route_color("wild_like"), route_color("escape_unresolved")])
+    ax.bar([route_label(r) for r in route_counts_neg.index], route_counts_neg.values, color=[route_color("KG3_like"), route_color("KG46_REC_like"), route_color("wild_like"), route_color("escape_unresolved")])
     ax.set_ylim(0, max(route_counts_neg.values.max() + 1, 12))
     for idx, val in enumerate(route_counts_neg.values):
         ax.text(idx, val + 0.3, str(int(val)), ha="center", va="bottom", fontsize=11)
@@ -531,7 +544,7 @@ def make_figure4(data: dict[str, pd.DataFrame]) -> None:
     colors = [route_color(x) for x in rec_late["smoothed_route_call"]]
     ax.bar(rec_late["window_id"], rec_late["mean_margin"], color=colors, edgecolor="#333333", linewidth=0.5)
     for i, row in rec_late.iterrows():
-        ax.text(i, max(row["mean_margin"], 0) + 0.003, row["smoothed_route_call"], rotation=90, ha="center", va="bottom", fontsize=8)
+        ax.text(i, max(row["mean_margin"], 0) + 0.003, route_label(row["smoothed_route_call"]), rotation=90, ha="center", va="bottom", fontsize=8)
     ax.set_ylabel("Mean margin")
     ax.set_title("Late-window route support")
     ax.set_ylim(0, rec_late["mean_margin"].max() + 0.05)
@@ -623,7 +636,7 @@ def make_figure5(data: dict[str, pd.DataFrame]) -> None:
         ("2", "KG4/REC C4 coding-sequence swap", "direct coding-side transfer test for the C4-centered branch"),
         ("3", "Support assays if already lab-ready", "C4-BAM1/BAM2 split-luc or Co-IP first; V2-HDA6 only as a comparison axis"),
     ]
-    ys = [0.84, 0.56, 0.28]
+    ys = [0.88, 0.60, 0.32]
     card_colors = ["#F58518", "#54A24B", "#4C78A8"]
     for (rank, title, note), y, color in zip(items, ys, card_colors):
         rect = FancyBboxPatch((0.06, y - 0.12), 0.88, 0.18, boxstyle="round,pad=0.02,rounding_size=0.03", fc=color + "20", ec=color, lw=2)
@@ -631,7 +644,7 @@ def make_figure5(data: dict[str, pd.DataFrame]) -> None:
         ax.text(0.11, y, rank, fontsize=20, fontweight="bold", color=color, va="center")
         ax.text(0.19, y + 0.03, title, fontsize=13, fontweight="bold", va="center")
         ax.text(0.19, y - 0.04, wrap(note, 44), fontsize=10.5, va="center")
-    ax.text(0.06, 0.08, wrap("AF3 remains a support-only layer. It strengthens pair ordering but does not replace the transfer tests or prove stable binding by itself.", 80), fontsize=10.5)
+    ax.text(0.06, 0.035, wrap("AF3 remains a support-only layer. It strengthens pair ordering but does not replace the transfer tests or prove stable binding by itself.", 80), fontsize=10.5)
     fig.tight_layout(rect=[0, 0, 1, 0.94])
     fig.savefig(OUT / "figure5_af3_firstpass_submission.png", dpi=300, bbox_inches="tight")
     fig.savefig(OUT / "figure5_af3_firstpass_submission.svg", bbox_inches="tight")
