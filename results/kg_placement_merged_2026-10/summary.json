@@ -1,0 +1,223 @@
+{
+  "merge": {
+    "KG6": "KG5"
+  },
+  "n_isolates": {
+    "KG1": 32,
+    "KG2": 17,
+    "KG3": 26,
+    "KG4": 43,
+    "KG5": 61,
+    "REC": 15
+  },
+  "strain_cut": 0.94,
+  "block": [
+    1950,
+    2650
+  ],
+  "baselines": {
+    "IL_internal_cohesion": 0.979,
+    "Mild_internal_cohesion": 0.9788,
+    "IL_to_Mild_distance": 0.9238
+  },
+  "table4": [
+    {
+      "group": "KG1",
+      "n": 32,
+      "nearest_reference": "AB116631.1",
+      "nearest_desc": "AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari",
+      "nearest_identity": 0.9968,
+      "mean_vs_IL": 0.9771,
+      "mean_vs_Mild": 0.9228,
+      "placement": "inside TYLCV-IL"
+    },
+    {
+      "group": "KG2",
+      "n": 17,
+      "nearest_reference": "AB439841.1",
+      "nearest_desc": "AB439841.1 Tomato yellow leaf curl virus-[Tochigi] DNA, complete genom",
+      "nearest_identity": 0.996,
+      "mean_vs_IL": 0.9785,
+      "mean_vs_Mild": 0.9234,
+      "placement": "inside TYLCV-IL"
+    },
+    {
+      "group": "KG3",
+      "n": 26,
+      "nearest_reference": "AB116631.1",
+      "nearest_desc": "AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari",
+      "nearest_identity": 0.9957,
+      "mean_vs_IL": 0.9803,
+      "mean_vs_Mild": 0.9258,
+      "placement": "inside TYLCV-IL"
+    },
+    {
+      "group": "KG4",
+      "n": 43,
+      "nearest_reference": "AB116631.1",
+      "nearest_desc": "AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari",
+      "nearest_identity": 0.9445,
+      "mean_vs_IL": 0.9309,
+      "mean_vs_Mild": 0.9149,
+      "placement": "neither reference class"
+    },
+    {
+      "group": "KG5",
+      "n": 61,
+      "nearest_reference": "AF105975.1",
+      "nearest_desc": "AF105975.1 Tomato yellow leaf curl virus-Mild[Portugal], complete geno",
+      "nearest_identity": 0.9828,
+      "mean_vs_IL": 0.9224,
+      "mean_vs_Mild": 0.9779,
+      "placement": "inside TYLCV-Mild"
+    },
+    {
+      "group": "REC",
+      "n": 15,
+      "nearest_reference": "AB116631.1",
+      "nearest_desc": "AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari",
+      "nearest_identity": 0.932,
+      "mean_vs_IL": 0.9209,
+      "mean_vs_Mild": 0.9176,
+      "placement": "neither reference class"
+    }
+  ],
+  "label_reachability": {
+    "KG1": {
+      "IL_hits": 111,
+      "IL_total": 112,
+      "Mild_hits": 0,
+      "Mild_total": 22
+    },
+    "KG2": {
+      "IL_hits": 111,
+      "IL_total": 112,
+      "Mild_hits": 0,
+      "Mild_total": 22
+    },
+    "KG3": {
+      "IL_hits": 111,
+      "IL_total": 112,
+      "Mild_hits": 0,
+      "Mild_total": 22
+    },
+    "KG4": {
+      "IL_hits": 4,
+      "IL_total": 112,
+      "Mild_hits": 1,
+      "Mild_total": 22
+    },
+    "KG5": {
+      "IL_hits": 1,
+      "IL_total": 112,
+      "Mild_hits": 21,
+      "Mild_total": 22
+    },
+    "REC": {
+      "IL_hits": 0,
+      "IL_total": 112,
+      "Mild_hits": 1,
+      "Mild_total": 22
+    }
+  },
+  "table6_module_vs_donors": [
+    {
+      "group": "KG1",
+      "TYLCV-IL": 98.71,
+      "TYLCV-Mild": 78.56,
+      "HYVV AB178945": 78.41,
+      "HYVV-DJ": 76.81,
+      "TbLCV IS4": 78.26,
+      "TbLCV KH6": 77.01
+    },
+    {
+      "group": "KG2",
+      "TYLCV-IL": 98.29,
+      "TYLCV-Mild": 78.42,
+      "HYVV AB178945": 78.55,
+      "HYVV-DJ": 77.39,
+      "TbLCV IS4": 78.52,
+      "TbLCV KH6": 77.6
+    },
+    {
+      "group": "KG3",
+      "TYLCV-IL": 98.71,
+      "TYLCV-Mild": 78.56,
+      "HYVV AB178945": 78.41,
+      "HYVV-DJ": 76.81,
+      "TbLCV IS4": 78.26,
+      "TbLCV KH6": 77.01
+    },
+    {
+      "group": "KG4",
+      "TYLCV-IL": 83.72,
+      "TYLCV-Mild": 76.5,
+      "HYVV AB178945": 93.62,
+      "HYVV-DJ": 88.06,
+      "TbLCV IS4": 92.61,
+      "TbLCV KH6": 88.36
+    },
+    {
+      "group": "KG5",
+      "TYLCV-IL": 78.62,
+      "TYLCV-Mild": 98.28,
+      "HYVV AB178945": 74.06,
+      "HYVV-DJ": 73.62,
+      "TbLCV IS4": 74.35,
+      "TbLCV KH6": 72.82
+    },
+    {
+      "group": "REC",
+      "TYLCV-IL": 80.52,
+      "TYLCV-Mild": 77.34,
+      "HYVV AB178945": 89.7,
+      "HYVV-DJ": 93.62,
+      "TbLCV IS4": 89.64,
+      "TbLCV KH6": 93.75
+    }
+  ],
+  "table7_vs_japanese": [
+    {
+      "group": "KG1",
+      "Rec71": 92.75,
+      "Rec103": 92.72,
+      "TYLCV-Mld[JR:Mie]": 92.59,
+      "reading": "below threshold"
+    },
+    {
+      "group": "KG2",
+      "Rec71": 93.89,
+      "Rec103": 93.54,
+      "TYLCV-Mld[JR:Mie]": 92.93,
+      "reading": "below threshold"
+    },
+    {
+      "group": "KG3",
+      "Rec71": 93.23,
+      "Rec103": 93.24,
+      "TYLCV-Mld[JR:Mie]": 93.03,
+      "reading": "below threshold"
+    },
+    {
+      "group": "KG4",
+      "Rec71": 95.71,
+      "Rec103": 95.8,
+      "TYLCV-Mld[JR:Mie]": 95.73,
+      "reading": "same strain"
+    },
+    {
+      "group": "KG5",
+      "Rec71": 92.09,
+      "Rec103": 92.2,
+      "TYLCV-Mld[JR:Mie]": 91.96,
+      "reading": "below threshold"
+    },
+    {
+      "group": "REC",
+      "Rec71": 94.22,
+      "Rec103": 94.31,
+      "TYLCV-Mld[JR:Mie]": 94.03,
+      "reading": "same strain"
+    }
+  ]
+}

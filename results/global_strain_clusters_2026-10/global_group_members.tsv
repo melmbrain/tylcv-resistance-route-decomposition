@@ -1,0 +1,1200 @@
+group	name	tag	country
+G1	KG1__AB636409.1	KR:KG1	South Korea
+G1	KG1__AB636411.1	KR:KG1	South Korea
+G1	KG1__GQ141873.1	KR:KG1	South Korea
+G1	KG1__GU325634.1	KR:KG1	South Korea
+G1	KG1__HM130912.1	KR:KG1	South Korea
+G1	KG1__HM856873.1	KR:KG1	South Korea
+G1	KG1__HM856909.1	KR:KG1	South Korea
+G1	KG1__HM856913.1	KR:KG1	South Korea
+G1	KG1__HM856914.1	KR:KG1	South Korea
+G1	KG1__HM856915.1	KR:KG1	South Korea
+G1	KG1__HM856917.1	KR:KG1	South Korea
+G1	KG1__HM856919.1	KR:KG1	South Korea
+G1	KG1__JN183873.1	KR:KG1	South Korea
+G1	KG1__JN183874.1	KR:KG1	South Korea
+G1	KG1__JN183875.1	KR:KG1	South Korea
+G1	KG1__JN183879.1	KR:KG1	South Korea
+G1	KG1__JN680149.1	KR:KG1	South Korea
+G1	KG1__JQ013089.1	KR:KG1	South Korea
+G1	KG1__JQ013090.1	KR:KG1	South Korea
+G1	KG1__JQ013091.1	KR:KG1	South Korea
+G1	KG1__JX961665.1	KR:KG1	South Korea
+G1	KG1__JX961666.1	KR:KG1	South Korea
+G1	KG1__JX961667.1	KR:KG1	South Korea
+G1	KG1__KF225312.1	KR:KG1	South Korea
+G1	KG1__KY111368.1	KR:KG1	South Korea
+G1	KG2__AB613208.1	KR:KG2	South Korea
+G1	KG2__AB613209.1	KR:KG2	South Korea
+G1	KG2__AB636264.1	KR:KG2	South Korea
+G1	KG2__AB636410.1	KR:KG2	South Korea
+G1	KG2__AB636412.1	KR:KG2	South Korea
+G1	KG2__AB669434.1	KR:KG2	South Korea
+G1	KG2__GU325632.1	KR:KG2	South Korea
+G1	KG2__GU325633.1	KR:KG2	South Korea
+G1	KG2__HM130913.1	KR:KG2	South Korea
+G1	KG2__HM130914.1	KR:KG2	South Korea
+G1	KG2__HM856918.1	KR:KG2	South Korea
+G1	KG2__JN183877.1	KR:KG2	South Korea
+G1	KG2__JN183878.1	KR:KG2	South Korea
+G1	KG2__JX961668.1	KR:KG2	South Korea
+G1	KG2__JX961669.1	KR:KG2	South Korea
+G1	KG3__KG3_16IP	KR:KG3	South Korea
+G1	KG3__KG3_D14	KR:KG3	South Korea
+G1	KG3__KG3_D15	KR:KG3	South Korea
+G1	KG3__KG3_D16	KR:KG3	South Korea
+G1	KG3__KG3_D17	KR:KG3	South Korea
+G1	KG3__KG3_D26	KR:KG3	South Korea
+G1	KG3__KG3_D30	KR:KG3	South Korea
+G1	KG3__KG3_D31	KR:KG3	South Korea
+G1	KG3__KG3_D33	KR:KG3	South Korea
+G1	KG3__KG3_D34	KR:KG3	South Korea
+G1	KG3__KG3_D35	KR:KG3	South Korea
+G1	KG3__KG3_D37	KR:KG3	South Korea
+G1	KG3__KG3_D40	KR:KG3	South Korea
+G1	KG3__KG3_D5	KR:KG3	South Korea
+G1	KG3__KG3_IP12	KR:KG3	South Korea
+G1	KG3__KG3_IP13	KR:KG3	South Korea
+G1	KG3__KG3_IP19	KR:KG3	South Korea
+G1	KG3__KG3_IP22	KR:KG3	South Korea
+G1	KG3__KG3_IP23	KR:KG3	South Korea
+G1	KG3__KG3_IP24	KR:KG3	South Korea
+G1	KG3__KG3_IP25	KR:KG3	South Korea
+G1	KG3__KG3_IP57	KR:KG3	South Korea
+G1	KG3__KG3_TK16	KR:KG3	South Korea
+G1	KG3__KG3_TK49	KR:KG3	South Korea
+G1	AB110217.1	ref:IL	Japan
+G1	AB116629.1	ref:IL	Japan
+G1	AB116630.1	ref:IL	Japan
+G1	AB192965.1	ref:IL	Japan
+G1	AB363566.1	ref:unlabelled	Japan
+G1	AB439841.1	ref:unlabelled	Japan
+G1	AF024715.2	ref:unlabelled	unknown
+G1	AJ223505.1	ref:unlabelled	unknown
+G1	AJ489258.1	ref:unlabelled	Spain
+G1	AJ812277.1	ref:unlabelled	Turkey
+G1	AM282874.1	ref:unlabelled	China
+G1	AM409201.1	ref:unlabelled	Reunion
+G1	AM698117.1	ref:unlabelled	China
+G1	AM698118.1	ref:unlabelled	China
+G1	AM698119.1	ref:unlabelled	China
+G1	AY134494.1	ref:unlabelled	unknown
+G1	AY530931.1	ref:unlabelled	United States
+G1	AY594174.1	ref:unlabelled	Egypt
+G1	DI370120.1	ref:unlabelled	unknown
+G1	DI370155.1	ref:unlabelled	unknown
+G1	DI370157.1	ref:unlabelled	unknown
+G1	DI370159.1	ref:unlabelled	unknown
+G1	DI370160.1	ref:unlabelled	unknown
+G1	DI370162.1	ref:unlabelled	unknown
+G1	DI370163.1	ref:unlabelled	unknown
+G1	DI370165.1	ref:unlabelled	unknown
+G1	DI370168.1	ref:unlabelled	unknown
+G1	DI370169.1	ref:unlabelled	unknown
+G1	DI370170.1	ref:unlabelled	unknown
+G1	DI370171.1	ref:unlabelled	unknown
+G1	DI370172.1	ref:unlabelled	unknown
+G1	DI370173.1	ref:unlabelled	unknown
+G1	FJ012358.1	ref:unlabelled	Mexico
+G1	FJ355946.1	ref:unlabelled	Iran
+G1	FJ439569.1	ref:unlabelled	Netherlands
+G1	FN252890.1	ref:unlabelled	China
+G1	FN256256.1	ref:unlabelled	China
+G1	FN256257.1	ref:unlabelled	China
+G1	FN256258.1	ref:unlabelled	China
+G1	FN256259.1	ref:unlabelled	China
+G1	FN650808.1	ref:unlabelled	China
+G1	FR851297.1	ref:IL	Grenada
+G1	GQ352537.1	ref:unlabelled	China
+G1	GQ861426.1	ref:IL	Jordan
+G1	GU076440.1	ref:IL	Iran
+G1	GU076444.1	ref:IL	Iran
+G1	GU076445.1	ref:IL	Iran
+G1	GU076446.1	ref:IL	Iran
+G1	GU111505.1	ref:unlabelled	China
+G1	GU178813.1	ref:IL	Australia
+G1	GU178815.1	ref:IL	Australia
+G1	GU178816.1	ref:IL	Australia
+G1	GU178817.1	ref:IL	Australia
+G1	GU178818.1	ref:IL	Australia
+G1	GU178820.1	ref:IL	Australia
+G1	GU322423.2	ref:unlabelled	United States
+G1	GU322424.2	ref:unlabelled	United States
+G1	GU348995.1	ref:unlabelled	China
+G1	GU355941.1	ref:unlabelled	Guatemala
+G1	GU434141.1	ref:IL	China
+G1	GU434142.1	ref:IL	China
+G1	GU434144.1	ref:IL	China
+G1	GU563330.1	ref:unlabelled	China
+G1	GU951436.1	ref:unlabelled	China
+G1	GU951437.1	ref:unlabelled	China
+G1	GU983859.1	ref:unlabelled	China
+G1	HE603241.1	ref:unlabelled	New Caledonia
+G1	HE603242.1	ref:unlabelled	New Caledonia
+G1	HE603243.1	ref:unlabelled	New Caledonia
+G1	HE603245.1	ref:unlabelled	New Caledonia
+G1	HE603246.1	ref:unlabelled	New Caledonia
+G1	HF548826.1	ref:unlabelled	Estonia
+G1	HM043732.1	ref:unlabelled	China
+G1	HM208334.1	ref:unlabelled	China
+G1	HM358879.1	ref:unlabelled	China
+G1	HM448447.1	ref:unlabelled	Mauritius
+G1	HM459851.1	ref:unlabelled	Mexico
+G1	HM627880.1	ref:unlabelled	China
+G1	HM627881.1	ref:unlabelled	China
+G1	HM627882.1	ref:unlabelled	China
+G1	HM627883.1	ref:unlabelled	China
+G1	HM627884.1	ref:unlabelled	China
+G1	HM627885.1	ref:unlabelled	China
+G1	HM988987.1	ref:unlabelled	United States
+G1	HQ702861.1	ref:unlabelled	China
+G1	HQ702862.1	ref:unlabelled	China
+G1	HQ702863.1	ref:unlabelled	China
+G1	HV939990.1	ref:unlabelled	unknown
+G1	HV942768.1	ref:unlabelled	unknown
+G1	HV942769.1	ref:unlabelled	unknown
+G1	JF301667.1	ref:unlabelled	China
+G1	JF301668.1	ref:unlabelled	China
+G1	JF414236.1	ref:unlabelled	China
+G1	JF414237.1	ref:unlabelled	China
+G1	JF727878.1	ref:unlabelled	China
+G1	JF817218.1	ref:unlabelled	China
+G1	JF833036.1	ref:unlabelled	China
+G1	JF964959.1	ref:unlabelled	China
+G1	JN412854.1	ref:unlabelled	China
+G1	JN680353.1	ref:unlabelled	Mexico
+G1	JN990922.1	ref:unlabelled	China
+G1	JN990923.1	ref:unlabelled	China
+G1	JN990924.1	ref:unlabelled	China
+G1	JN990925.1	ref:unlabelled	China
+G1	JN990926.1	ref:unlabelled	China
+G1	JN990927.1	ref:unlabelled	China
+G1	JN990928.1	ref:unlabelled	China
+G1	JQ004028.1	ref:unlabelled	China
+G1	JQ004045.1	ref:unlabelled	China
+G1	JQ004047.1	ref:unlabelled	China
+G1	JQ004048.1	ref:unlabelled	China
+G1	JQ004049.1	ref:unlabelled	China
+G1	JQ004050.1	ref:unlabelled	China
+G1	JQ004051.1	ref:unlabelled	China
+G1	JQ004052.1	ref:unlabelled	China
+G1	JQ034613.1	ref:unlabelled	China
+G1	JQ038232.1	ref:unlabelled	China
+G1	JQ038233.1	ref:unlabelled	China
+G1	JQ038234.1	ref:unlabelled	China
+G1	JQ038235.1	ref:unlabelled	China
+G1	JQ038236.1	ref:unlabelled	China
+G1	JQ038237.1	ref:unlabelled	China
+G1	JQ038238.1	ref:unlabelled	China
+G1	JQ038239.1	ref:unlabelled	China
+G1	JQ038240.1	ref:unlabelled	China
+G1	JQ231214.1	ref:unlabelled	Iran
+G1	JQ303121.1	ref:IL	Mexico
+G1	JQ326957.1	ref:unlabelled	China
+G1	JQ411237.1	ref:unlabelled	China
+G1	JQ414025.1	ref:unlabelled	Iran
+G1	JQ807735.1	ref:unlabelled	China
+G1	JQ867092.1	ref:IL	China
+G1	JQ928348.1	ref:unlabelled	Iran
+G1	JQ928349.1	ref:unlabelled	Iran
+G1	JX070042.1	ref:unlabelled	China
+G1	JX070043.1	ref:unlabelled	China
+G1	JX070044.1	ref:unlabelled	China
+G1	JX070045.1	ref:unlabelled	China
+G1	JX128099.1	ref:IL	China
+G1	JX128100.1	ref:IL	China
+G1	JX131286.1	ref:unlabelled	Jordan
+G1	JX444575.1	ref:unlabelled	Jordan
+G1	JX456637.1	ref:unlabelled	China
+G1	JX456638.1	ref:unlabelled	China
+G1	JX456639.1	ref:unlabelled	China
+G1	JX456640.1	ref:unlabelled	China
+G1	JX456641.1	ref:unlabelled	China
+G1	JX456642.1	ref:unlabelled	China
+G1	JX456644.1	ref:unlabelled	China
+G1	JX669541.1	ref:unlabelled	China
+G1	JX669542.1	ref:unlabelled	China
+G1	JX669543.1	ref:unlabelled	China
+G1	JX669544.1	ref:unlabelled	China
+G1	JX675237.1	ref:unlabelled	China
+G1	JX856172.1	ref:unlabelled	China
+G1	JX856173.1	ref:unlabelled	China
+G1	JX910534.1	ref:unlabelled	China
+G1	JX997798.1	ref:unlabelled	China
+G1	JX997799.1	ref:unlabelled	China
+G1	JX997800.1	ref:unlabelled	China
+G1	KC106635.1	ref:IL	Iran
+G1	KC106636.1	ref:IL	Iran
+G1	KC106637.1	ref:IL	Iran
+G1	KC106638.1	ref:IL	Iran
+G1	KC106641.1	ref:IL	Iran
+G1	KC106650.1	ref:IL	Iran
+G1	KC106651.1	ref:IL	Iran
+G1	KC106652.1	ref:IL	Iran
+G1	KC138543.1	ref:unlabelled	China
+G1	KC138544.1	ref:unlabelled	China
+G1	KC138545.1	ref:unlabelled	China
+G1	KC138546.1	ref:unlabelled	China
+G1	KC211184.1	ref:unlabelled	China
+G1	KC312655.1	ref:unlabelled	China
+G1	KC312656.1	ref:unlabelled	China
+G1	KC312657.1	ref:unlabelled	China
+G1	KC312658.1	ref:unlabelled	China
+G1	KC312659.1	ref:unlabelled	China
+G1	KC312660.1	ref:unlabelled	China
+G1	KC312661.1	ref:unlabelled	China
+G1	KC312662.1	ref:unlabelled	China
+G1	KC312663.1	ref:unlabelled	China
+G1	KC312664.1	ref:unlabelled	China
+G1	KC312665.1	ref:unlabelled	China
+G1	KC312666.1	ref:unlabelled	China
+G1	KC312667.1	ref:unlabelled	China
+G1	KC312668.1	ref:unlabelled	China
+G1	KC312669.1	ref:unlabelled	China
+G1	KC312670.1	ref:unlabelled	China
+G1	KC312671.1	ref:unlabelled	China
+G1	KC312672.1	ref:unlabelled	China
+G1	KC312673.1	ref:unlabelled	China
+G1	KC428753.1	ref:unlabelled	China
+G1	KC677732.1	ref:unlabelled	Japan
+G1	KC702796.1	ref:unlabelled	China
+G1	KC702797.1	ref:unlabelled	China
+G1	KC702798.1	ref:unlabelled	China
+G1	KC810892.1	ref:IL	China
+G1	KC852147.1	ref:unlabelled	China
+G1	KC852149.1	ref:unlabelled	China
+G1	KC852150.1	ref:unlabelled	China
+G1	KC852151.1	ref:unlabelled	China
+G1	KC953602.1	ref:unlabelled	Spain
+G1	KC999844.1	ref:unlabelled	China
+G1	KC999845.1	ref:unlabelled	China
+G1	KC999846.1	ref:unlabelled	China
+G1	KC999847.1	ref:unlabelled	China
+G1	KC999848.1	ref:unlabelled	China
+G1	KC999849.1	ref:unlabelled	China
+G1	KC999850.1	ref:unlabelled	China
+G1	KC999851.1	ref:unlabelled	China
+G1	KF356163.1	ref:unlabelled	China
+G1	KF533855.1	ref:unlabelled	Costa Rica
+G1	KF612971.1	ref:unlabelled	China
+G1	KF906542.1	ref:unlabelled	China
+G1	KJ125410.1	ref:unlabelled	China
+G1	KJ125411.1	ref:unlabelled	China
+G1	KJ140787.1	ref:unlabelled	China
+G1	KJ140788.1	ref:unlabelled	China
+G1	KJ466047.1	ref:unlabelled	Japan
+G1	KJ546418.1	ref:unlabelled	China
+G1	KJ585666.1	ref:unlabelled	Japan
+G1	KJ754186.1	ref:unlabelled	China
+G1	KJ754187.1	ref:unlabelled	China
+G1	KJ754188.1	ref:unlabelled	China
+G1	KJ754189.1	ref:unlabelled	China
+G1	KJ754190.1	ref:unlabelled	China
+G1	KJ754191.1	ref:unlabelled	China
+G1	KJ754192.1	ref:unlabelled	China
+G1	KJ754193.1	ref:unlabelled	China
+G1	KJ754194.1	ref:unlabelled	China
+G1	KJ850344.1	ref:unlabelled	China
+G1	KJ879948.1	ref:unlabelled	China
+G1	KJ879949.1	ref:unlabelled	China
+G1	KJ879950.1	ref:unlabelled	China
+G1	KM435320.1	ref:unlabelled	China
+G1	KM435321.1	ref:unlabelled	China
+G1	KM435322.1	ref:unlabelled	China
+G1	KM435323.1	ref:unlabelled	China
+G1	KM435324.1	ref:unlabelled	China
+G1	KM435325.1	ref:unlabelled	China
+G1	KM435326.1	ref:unlabelled	China
+G1	KM435327.1	ref:unlabelled	China
+G1	KM435328.1	ref:unlabelled	China
+G1	KM506947.1	ref:unlabelled	China
+G1	KM506948.1	ref:unlabelled	China
+G1	KM506949.1	ref:unlabelled	China
+G1	KM506950.1	ref:unlabelled	China
+G1	KM506951.1	ref:unlabelled	China
+G1	KM506952.1	ref:unlabelled	China
+G1	KM506953.1	ref:unlabelled	China
+G1	KM506954.1	ref:unlabelled	China
+G1	KM506955.1	ref:unlabelled	China
+G1	KM506956.1	ref:unlabelled	China
+G1	KM506958.1	ref:unlabelled	China
+G1	KM506959.1	ref:unlabelled	China
+G1	KM506960.1	ref:unlabelled	China
+G1	KM506961.1	ref:unlabelled	China
+G1	KM926625.1	ref:unlabelled	Cuba
+G1	KM926626.1	ref:unlabelled	Cuba
+G1	KP684146.1	ref:unlabelled	China
+G1	KP685598.1	ref:unlabelled	China
+G1	KT099157.1	ref:unlabelled	Spain
+G1	KT338293.1	ref:unlabelled	China
+G1	KT338294.1	ref:unlabelled	China
+G1	KT338295.1	ref:unlabelled	China
+G1	KT338296.1	ref:unlabelled	China
+G1	KT852577.1	ref:unlabelled	China
+G1	KT921303.1	ref:unlabelled	Egypt
+G1	KU517848.1	ref:unlabelled	China
+G1	KU517849.1	ref:unlabelled	China
+G1	KU760888.1	ref:unlabelled	China
+G1	KU760889.1	ref:unlabelled	China
+G1	KU760890.1	ref:unlabelled	China
+G1	KU760891.1	ref:unlabelled	China
+G1	KU836749.1	ref:unlabelled	Mexico
+G1	KU836750.1	ref:unlabelled	Mexico
+G1	KU934104.1	ref:unlabelled	China
+G1	KU975396.1	ref:unlabelled	China
+G1	KU975397.1	ref:unlabelled	China
+G1	KU975398.1	ref:unlabelled	China
+G1	KU975399.1	ref:unlabelled	China
+G1	KU981040.1	ref:unlabelled	Trinidad and Tobago
+G1	KU981047.1	ref:unlabelled	Trinidad and Tobago
+G1	KX024639.1	ref:IL	United States
+G1	KX024640.1	ref:IL	United States
+G1	KX024641.1	ref:IL	United States
+G1	KX024642.1	ref:IL	United States
+G1	KX024643.1	ref:IL	United States
+G1	KX024647.1	ref:IL	United States
+G1	KX034538.1	ref:unlabelled	China
+G1	KX034539.1	ref:unlabelled	China
+G1	KX034540.1	ref:unlabelled	China
+G1	KX034541.1	ref:unlabelled	China
+G1	KX034542.1	ref:unlabelled	China
+G1	KX034543.1	ref:unlabelled	China
+G1	KX034544.1	ref:unlabelled	China
+G1	KX034545.1	ref:unlabelled	China
+G1	KX034546.1	ref:unlabelled	China
+G1	KX034547.1	ref:unlabelled	China
+G1	KX034548.1	ref:unlabelled	China
+G1	KX034549.1	ref:unlabelled	China
+G1	KX034550.1	ref:unlabelled	China
+G1	KX034551.1	ref:unlabelled	China
+G1	KX034552.1	ref:unlabelled	China
+G1	KX034553.1	ref:unlabelled	China
+G1	KX347094.1	ref:unlabelled	Australia
+G1	KX347095.1	ref:unlabelled	Australia
+G1	KX347096.1	ref:unlabelled	Australia
+G1	KX347101.1	ref:unlabelled	Australia
+G1	KX347102.1	ref:unlabelled	Australia
+G1	KX347103.1	ref:unlabelled	Australia
+G1	KX347104.1	ref:unlabelled	Australia
+G1	KX347105.1	ref:unlabelled	Australia
+G1	KX347106.1	ref:unlabelled	Australia
+G1	KX347107.1	ref:unlabelled	Australia
+G1	KX347108.1	ref:unlabelled	Australia
+G1	KX347109.1	ref:unlabelled	Australia
+G1	KX347110.1	ref:unlabelled	Australia
+G1	KX347111.1	ref:unlabelled	Australia
+G1	KX347112.1	ref:unlabelled	Australia
+G1	KX347113.1	ref:unlabelled	Australia
+G1	KX347114.1	ref:unlabelled	Australia
+G1	KX347116.1	ref:unlabelled	Australia
+G1	KX347117.1	ref:unlabelled	Australia
+G1	KX347119.1	ref:unlabelled	Australia
+G1	KX347120.1	ref:unlabelled	Australia
+G1	KX347122.1	ref:unlabelled	Australia
+G1	KX347123.1	ref:unlabelled	Australia
+G1	KX347124.1	ref:unlabelled	Australia
+G1	KX347125.1	ref:unlabelled	Australia
+G1	KX347126.1	ref:unlabelled	Australia
+G1	KX347127.1	ref:unlabelled	Australia
+G1	KX347128.1	ref:unlabelled	Australia
+G1	KX347129.1	ref:unlabelled	Australia
+G1	KX347130.1	ref:unlabelled	Australia
+G1	KX347131.1	ref:unlabelled	Australia
+G1	KX347132.1	ref:unlabelled	Australia
+G1	KX347134.1	ref:unlabelled	Australia
+G1	KX347136.1	ref:unlabelled	Australia
+G1	KX347137.1	ref:unlabelled	Australia
+G1	KX347139.1	ref:unlabelled	Australia
+G1	KX347140.1	ref:unlabelled	Australia
+G1	KX347141.1	ref:unlabelled	Australia
+G1	KX347143.1	ref:unlabelled	Australia
+G1	KX347144.1	ref:unlabelled	Australia
+G1	KX347155.1	ref:unlabelled	Iran
+G1	KX347156.1	ref:unlabelled	Iran
+G1	KX347157.1	ref:unlabelled	Iran
+G1	KX347158.1	ref:unlabelled	Iran
+G1	KX347159.1	ref:unlabelled	Iran
+G1	KX347160.1	ref:unlabelled	Iran
+G1	KX347161.1	ref:unlabelled	Iran
+G1	KX347162.1	ref:unlabelled	Iran
+G1	KX347163.1	ref:unlabelled	Iran
+G1	KX347164.1	ref:unlabelled	Iran
+G1	KX347165.1	ref:unlabelled	Iran
+G1	KX347166.1	ref:unlabelled	Iran
+G1	KX347167.1	ref:unlabelled	Mauritius
+G1	KX347168.1	ref:unlabelled	Mauritius
+G1	KX347170.1	ref:unlabelled	Mauritius
+G1	KX347172.1	ref:unlabelled	Mauritius
+G1	KX427166.1	ref:unlabelled	Mexico
+G1	KX440607.1	ref:unlabelled	Mexico
+G1	KX440611.1	ref:unlabelled	Mexico
+G1	KX885028.1	ref:unlabelled	China
+G1	KX885029.1	ref:unlabelled	China
+G1	KY064016.1	ref:unlabelled	Costa Rica
+G1	KY412552.1	ref:unlabelled	Azerbaijan
+G1	KY499717.1	ref:unlabelled	China
+G1	KY499718.1	ref:unlabelled	China
+G1	KY499719.1	ref:unlabelled	China
+G1	KY499720.1	ref:unlabelled	China
+G1	KY499721.1	ref:unlabelled	China
+G1	KY640456.1	ref:unlabelled	China
+G1	KY656825.1	ref:IL	French Polynesia
+G1	KY656826.1	ref:IL	French Polynesia
+G1	KY783940.1	ref:unlabelled	China
+G1	KY810789.1	ref:unlabelled	United Kingdom
+G1	KY965834.1	ref:unlabelled	United States
+G1	KY965835.1	ref:unlabelled	United States
+G1	KY965836.1	ref:unlabelled	United States
+G1	KY965837.1	ref:unlabelled	United States
+G1	KY965838.1	ref:unlabelled	United States
+G1	KY965839.1	ref:unlabelled	United States
+G1	KY965840.1	ref:unlabelled	United States
+G1	KY965841.1	ref:unlabelled	United States
+G1	KY965842.1	ref:unlabelled	United States
+G1	KY965843.1	ref:unlabelled	United States
+G1	KY965844.1	ref:unlabelled	United States
+G1	KY965845.1	ref:unlabelled	United States
+G1	KY965846.1	ref:unlabelled	United States
+G1	KY965847.1	ref:unlabelled	United States
+G1	KY965849.1	ref:unlabelled	United States
+G1	KY965851.1	ref:unlabelled	United States
+G1	KY965852.1	ref:unlabelled	United States
+G1	KY965853.1	ref:unlabelled	United States
+G1	KY965854.1	ref:unlabelled	United States
+G1	KY965855.1	ref:unlabelled	United States
+G1	KY965856.1	ref:unlabelled	United States
+G1	KY965857.1	ref:unlabelled	United States
+G1	KY965858.1	ref:unlabelled	United States
+G1	KY965859.1	ref:unlabelled	United States
+G1	KY965860.1	ref:unlabelled	United States
+G1	KY965861.1	ref:unlabelled	United States
+G1	KY965862.1	ref:unlabelled	United States
+G1	KY965863.1	ref:unlabelled	United States
+G1	KY965864.1	ref:unlabelled	United States
+G1	KY965865.1	ref:unlabelled	United States
+G1	KY965867.1	ref:unlabelled	United States
+G1	KY965868.1	ref:unlabelled	United States
+G1	KY965869.1	ref:unlabelled	United States
+G1	KY965870.1	ref:unlabelled	United States
+G1	KY965871.1	ref:unlabelled	United States
+G1	KY965872.1	ref:unlabelled	United States
+G1	KY965873.1	ref:unlabelled	United States
+G1	KY965874.1	ref:unlabelled	United States
+G1	KY965876.1	ref:unlabelled	United States
+G1	KY965879.1	ref:unlabelled	United States
+G1	KY965880.1	ref:unlabelled	United States
+G1	KY965881.1	ref:unlabelled	United States
+G1	KY965882.1	ref:unlabelled	United States
+G1	KY965883.1	ref:unlabelled	United States
+G1	KY965884.1	ref:unlabelled	United States
+G1	KY965885.1	ref:unlabelled	United States
+G1	KY965886.1	ref:unlabelled	United States
+G1	KY965887.1	ref:unlabelled	United States
+G1	KY965888.1	ref:unlabelled	United States
+G1	KY965889.1	ref:unlabelled	United States
+G1	KY965890.1	ref:unlabelled	United States
+G1	KY965891.1	ref:unlabelled	United States
+G1	KY965894.1	ref:unlabelled	United States
+G1	KY965895.1	ref:unlabelled	United States
+G1	KY965896.1	ref:unlabelled	United States
+G1	KY965897.1	ref:unlabelled	United States
+G1	KY965898.1	ref:unlabelled	United States
+G1	KY965899.1	ref:unlabelled	United States
+G1	KY965900.1	ref:unlabelled	United States
+G1	KY965906.1	ref:unlabelled	United States
+G1	KY965907.1	ref:unlabelled	United States
+G1	KY965908.1	ref:unlabelled	United States
+G1	KY965909.1	ref:unlabelled	United States
+G1	KY965911.1	ref:unlabelled	United States
+G1	KY965912.1	ref:unlabelled	United States
+G1	KY965913.1	ref:unlabelled	United States
+G1	KY965915.1	ref:unlabelled	United States
+G1	KY965916.1	ref:unlabelled	United States
+G1	KY965917.1	ref:unlabelled	United States
+G1	KY965919.1	ref:unlabelled	United States
+G1	KY965921.1	ref:unlabelled	United States
+G1	KY965922.1	ref:unlabelled	United States
+G1	KY971320.1	ref:unlabelled	United States
+G1	KY971321.1	ref:unlabelled	United States
+G1	KY971322.1	ref:unlabelled	United States
+G1	KY971323.1	ref:unlabelled	United States
+G1	KY971324.1	ref:unlabelled	United States
+G1	KY971326.1	ref:unlabelled	United States
+G1	KY971327.1	ref:unlabelled	United States
+G1	KY971328.1	ref:unlabelled	United States
+G1	KY971329.1	ref:unlabelled	United States
+G1	KY971330.1	ref:unlabelled	United States
+G1	KY971331.1	ref:unlabelled	United States
+G1	KY971332.1	ref:unlabelled	United States
+G1	KY971333.1	ref:unlabelled	United States
+G1	KY971337.1	ref:unlabelled	United States
+G1	KY971338.1	ref:unlabelled	United States
+G1	KY971339.1	ref:unlabelled	United States
+G1	KY971340.1	ref:unlabelled	United States
+G1	KY971341.1	ref:unlabelled	United States
+G1	KY971345.1	ref:unlabelled	United States
+G1	KY971346.1	ref:unlabelled	United States
+G1	KY971347.1	ref:unlabelled	United States
+G1	KY971349.1	ref:unlabelled	United States
+G1	KY971350.1	ref:unlabelled	United States
+G1	KY971351.1	ref:unlabelled	United States
+G1	KY971352.1	ref:unlabelled	United States
+G1	KY971353.1	ref:unlabelled	United States
+G1	KY971354.1	ref:unlabelled	United States
+G1	KY971355.1	ref:unlabelled	United States
+G1	KY971361.1	ref:unlabelled	United States
+G1	KY971362.1	ref:unlabelled	United States
+G1	KY971367.1	ref:unlabelled	United States
+G1	KY971368.1	ref:unlabelled	United States
+G1	KY971369.1	ref:unlabelled	United States
+G1	KY996463.1	ref:unlabelled	Trinidad and Tobago
+G1	LC099965.1	ref:IL	Japan
+G1	LC642631.1	ref:IL	Japan
+G1	LC790472.1	ref:unlabelled	Japan
+G1	LC790473.1	ref:unlabelled	Japan
+G1	LC790474.1	ref:unlabelled	Japan
+G1	LC790475.1	ref:unlabelled	Japan
+G1	LN812978.1	ref:IL	Morocco
+G1	LN846599.1	ref:IL	Morocco
+G1	LN846600.1	ref:IL	Morocco
+G1	LN846601.1	ref:IL	Morocco
+G1	LN846602.1	ref:IL	Morocco
+G1	LN846603.1	ref:IL	Morocco
+G1	LN846604.1	ref:IL	Morocco
+G1	LN846605.1	ref:IL	Morocco
+G1	LN846606.1	ref:IL	Morocco
+G1	LN846608.1	ref:IL	Morocco
+G1	LN846609.1	ref:IL	Morocco
+G1	LN846610.1	ref:IL	Morocco
+G1	LN846613.1	ref:IL	Morocco
+G1	LN846614.1	ref:IL	Morocco
+G1	LN846615.1	ref:IL	Morocco
+G1	LN846616.1	ref:IL	Morocco
+G1	LN846617.1	ref:IL	Morocco
+G1	MF405078.1	ref:unlabelled	Italy
+G1	MF590732.1	ref:unlabelled	China
+G1	MF590733.1	ref:unlabelled	China
+G1	MF590734.1	ref:unlabelled	China
+G1	MF590735.1	ref:unlabelled	China
+G1	MF590736.1	ref:unlabelled	China
+G1	MF590737.1	ref:unlabelled	China
+G1	MF590738.1	ref:unlabelled	China
+G1	MF590739.1	ref:unlabelled	China
+G1	MF590740.1	ref:unlabelled	China
+G1	MF590741.1	ref:unlabelled	China
+G1	MF590742.1	ref:unlabelled	China
+G1	MF590743.1	ref:unlabelled	China
+G1	MF668139.1	ref:unlabelled	China
+G1	MF668140.1	ref:unlabelled	China
+G1	MF668141.1	ref:unlabelled	China
+G1	MF669088.1	ref:unlabelled	United States
+G1	MF669090.1	ref:unlabelled	United States
+G1	MF669091.1	ref:unlabelled	United States
+G1	MF669093.1	ref:unlabelled	United States
+G1	MF669096.1	ref:unlabelled	United States
+G1	MF669097.1	ref:unlabelled	United States
+G1	MF669103.1	ref:unlabelled	United States
+G1	MF669105.1	ref:unlabelled	United States
+G1	MF669110.1	ref:unlabelled	United States
+G1	MF669111.1	ref:unlabelled	United States
+G1	MF669114.1	ref:unlabelled	United States
+G1	MF669115.1	ref:unlabelled	United States
+G1	MF669116.1	ref:unlabelled	United States
+G1	MF687350.1	ref:unlabelled	United States
+G1	MF945599.1	ref:unlabelled	Mexico
+G1	MG489967.1	ref:unlabelled	France
+G1	MG489968.1	ref:unlabelled	Italy
+G1	MG715488.1	ref:unlabelled	Spain
+G1	MG770210.1	ref:unlabelled	China
+G1	MG930476.1	ref:unlabelled	Jordan
+G1	MH205950.1	ref:unlabelled	China
+G1	MH644778.1	ref:IL	Spain
+G1	MH644779.1	ref:IL	Spain
+G1	MH644780.1	ref:IL	Spain
+G1	MH644781.1	ref:IL	Spain
+G1	MH644782.1	ref:IL	Spain
+G1	MH644783.1	ref:IL	Spain
+G1	MH644784.1	ref:IL	Spain
+G1	MH644785.1	ref:IL	Spain
+G1	MH644786.1	ref:IL	Spain
+G1	MH644787.1	ref:IL	Spain
+G1	MH644788.1	ref:IL	Spain
+G1	MH680947.1	ref:IL	Spain
+G1	MH680948.1	ref:IL	Spain
+G1	MH680949.1	ref:IL	Spain
+G1	MH680950.1	ref:IL	Spain
+G1	MH680951.1	ref:IL	Spain
+G1	MH680952.1	ref:IL	Spain
+G1	MH680953.1	ref:IL	Spain
+G1	MH680954.1	ref:IL	Spain
+G1	MH680955.1	ref:IL	Spain
+G1	MH680956.1	ref:IL	Spain
+G1	MH680957.1	ref:IL	Spain
+G1	MH680958.1	ref:IL	Spain
+G1	MH703582.1	ref:unlabelled	China
+G1	MH817479.1	ref:unlabelled	Italy
+G1	MH931766.1	ref:IL	Spain
+G1	MH931767.1	ref:IL	Spain
+G1	MH931768.1	ref:IL	Spain
+G1	MH931769.1	ref:IL	Spain
+G1	MH931770.1	ref:IL	Spain
+G1	MK449341.1	ref:unlabelled	China
+G1	MK495362.1	ref:unlabelled	China
+G1	MK558200.1	ref:unlabelled	China
+G1	MK558201.1	ref:unlabelled	China
+G1	MK560457.1	ref:unlabelled	China
+G1	MK562702.1	ref:unlabelled	China
+G1	MK562703.1	ref:unlabelled	China
+G1	MK595694.1	ref:unlabelled	China
+G1	MK643155.1	ref:unlabelled	Mexico
+G1	MK908813.1	ref:unlabelled	China
+G1	MK908814.1	ref:unlabelled	China
+G1	MK908815.1	ref:unlabelled	China
+G1	MN381713.1	ref:unlabelled	China
+G1	MN432609.1	ref:unlabelled	China
+G1	MN503087.1	ref:unlabelled	China
+G1	MN503088.1	ref:unlabelled	China
+G1	MN503089.1	ref:unlabelled	China
+G1	MN503091.1	ref:unlabelled	China
+G1	MN503094.1	ref:unlabelled	China
+G1	MN503096.1	ref:unlabelled	China
+G1	MN503098.1	ref:unlabelled	China
+G1	MN503100.1	ref:unlabelled	China
+G1	MN503101.1	ref:unlabelled	China
+G1	MN503102.1	ref:unlabelled	China
+G1	MN503104.1	ref:unlabelled	China
+G1	MN503105.1	ref:unlabelled	China
+G1	MN503106.1	ref:unlabelled	China
+G1	MN503107.1	ref:unlabelled	China
+G1	MN503108.1	ref:unlabelled	China
+G1	MN503109.1	ref:unlabelled	China
+G1	MN503111.1	ref:unlabelled	China
+G1	MN503112.1	ref:unlabelled	China
+G1	MN503113.1	ref:unlabelled	China
+G1	MN503114.1	ref:unlabelled	China
+G1	MN503115.1	ref:unlabelled	China
+G1	MN503116.1	ref:unlabelled	China
+G1	MN503117.1	ref:unlabelled	China
+G1	MN503119.1	ref:unlabelled	China
+G1	MN503120.1	ref:unlabelled	China
+G1	MN503121.1	ref:unlabelled	China
+G1	MN503122.1	ref:unlabelled	China
+G1	MN503123.1	ref:unlabelled	China
+G1	MN503124.1	ref:unlabelled	China
+G1	MN503127.1	ref:unlabelled	China
+G1	MN503128.1	ref:unlabelled	China
+G1	MN503129.1	ref:unlabelled	China
+G1	MN503130.1	ref:unlabelled	China
+G1	MN503131.1	ref:unlabelled	China
+G1	MN503132.1	ref:unlabelled	China
+G1	MN503133.1	ref:unlabelled	China
+G1	MN503134.1	ref:unlabelled	China
+G1	MN503135.1	ref:unlabelled	China
+G1	MN503136.1	ref:unlabelled	China
+G1	MN503138.1	ref:unlabelled	China
+G1	MN503139.1	ref:unlabelled	China
+G1	MN503140.1	ref:unlabelled	China
+G1	MN503141.1	ref:unlabelled	China
+G1	MN503142.1	ref:unlabelled	China
+G1	MN503143.1	ref:unlabelled	China
+G1	MN503144.1	ref:unlabelled	China
+G1	MN503145.1	ref:unlabelled	China
+G1	MN503146.1	ref:unlabelled	China
+G1	MN503147.1	ref:unlabelled	China
+G1	MN503148.1	ref:unlabelled	China
+G1	MN503149.1	ref:unlabelled	China
+G1	MN503150.1	ref:unlabelled	China
+G1	MN503151.1	ref:unlabelled	China
+G1	MN503153.1	ref:unlabelled	China
+G1	MN503155.1	ref:unlabelled	China
+G1	MN520575.1	ref:unlabelled	China
+G1	MN520576.1	ref:unlabelled	China
+G1	MN520577.1	ref:unlabelled	China
+G1	MN520578.1	ref:unlabelled	China
+G1	MN520579.1	ref:unlabelled	China
+G1	MN520580.1	ref:unlabelled	China
+G1	MN520583.1	ref:unlabelled	China
+G1	MN520584.1	ref:unlabelled	China
+G1	MN520585.1	ref:unlabelled	China
+G1	MN520587.1	ref:unlabelled	China
+G1	MN520588.1	ref:unlabelled	China
+G1	MN520589.1	ref:unlabelled	China
+G1	MN520590.1	ref:unlabelled	China
+G1	MN520592.1	ref:unlabelled	China
+G1	MN520593.1	ref:unlabelled	China
+G1	MN520594.1	ref:unlabelled	China
+G1	MN520596.1	ref:unlabelled	China
+G1	MN842307.1	ref:unlabelled	China
+G1	MN842308.1	ref:unlabelled	China
+G1	MN842309.1	ref:unlabelled	China
+G1	MN842311.1	ref:unlabelled	China
+G1	MN842313.1	ref:unlabelled	China
+G1	MN842314.1	ref:unlabelled	China
+G1	MN868257.1	ref:unlabelled	China
+G1	MN909040.1	ref:unlabelled	China
+G1	MN910280.1	ref:unlabelled	China
+G1	MN966542.1	ref:unlabelled	China
+G1	MN966544.1	ref:unlabelled	China
+G1	MN966545.1	ref:unlabelled	China
+G1	MN966546.1	ref:unlabelled	China
+G1	MN966547.1	ref:unlabelled	China
+G1	MN966549.1	ref:unlabelled	China
+G1	MN966551.1	ref:unlabelled	China
+G1	MN966552.1	ref:unlabelled	China
+G1	MN966553.1	ref:unlabelled	China
+G1	MN966554.1	ref:unlabelled	China
+G1	MN966555.1	ref:unlabelled	China
+G1	MT084806.1	ref:unlabelled	China
+G1	MT375608.1	ref:unlabelled	China
+G1	MT375609.1	ref:unlabelled	China
+G1	MT375611.1	ref:unlabelled	China
+G1	MW165293.1	ref:unlabelled	United States
+G1	MW165294.1	ref:unlabelled	United States
+G1	MW165295.1	ref:unlabelled	United States
+G1	MW165296.1	ref:unlabelled	United States
+G1	MW165298.1	ref:unlabelled	United States
+G1	MW286511.1	ref:unlabelled	China
+G1	MW373746.1	ref:unlabelled	United States
+G1	MW389933.1	ref:unlabelled	China
+G1	MW650813.1	ref:unlabelled	China
+G1	MW654012.1	ref:unlabelled	Costa Rica
+G1	MW678600.1	ref:unlabelled	China
+G1	MW735447.1	ref:unlabelled	China
+G1	MW735448.1	ref:unlabelled	China
+G1	MW735449.1	ref:unlabelled	China
+G1	MW735451.1	ref:unlabelled	China
+G1	MW779528.1	ref:unlabelled	China
+G1	MW779529.1	ref:unlabelled	China
+G1	MW779530.1	ref:unlabelled	China
+G1	MW779531.1	ref:unlabelled	China
+G1	MW779532.1	ref:unlabelled	China
+G1	MW779533.1	ref:unlabelled	China
+G1	MW807604.1	ref:unlabelled	Costa Rica
+G1	MW814908.1	ref:unlabelled	China
+G1	MW814909.1	ref:unlabelled	China
+G1	MW814910.1	ref:unlabelled	China
+G1	OM925530.1	ref:unlabelled	Iraq
+G1	OM925531.1	ref:unlabelled	Iraq
+G1	OM925533.1	ref:unlabelled	Iraq
+G1	OM925534.1	ref:unlabelled	Iraq
+G1	OM925535.1	ref:unlabelled	Iraq
+G1	ON093139.1	ref:unlabelled	China
+G1	ON093140.1	ref:unlabelled	China
+G1	ON093141.1	ref:unlabelled	China
+G1	ON093142.1	ref:unlabelled	China
+G1	ON093143.1	ref:unlabelled	China
+G1	ON093144.1	ref:unlabelled	China
+G1	ON093145.1	ref:unlabelled	China
+G1	ON093146.1	ref:unlabelled	China
+G1	ON093147.1	ref:unlabelled	China
+G1	ON093148.1	ref:unlabelled	China
+G1	ON093149.1	ref:unlabelled	China
+G1	ON093150.1	ref:unlabelled	China
+G1	ON093151.1	ref:unlabelled	China
+G1	ON093152.1	ref:unlabelled	China
+G1	ON093153.1	ref:unlabelled	China
+G1	ON206857.1	ref:unlabelled	China
+G1	ON321843.1	ref:unlabelled	United States
+G1	ON785706.1	ref:unlabelled	United States
+G1	ON864373.1	ref:unlabelled	Syria
+G1	ON864375.1	ref:unlabelled	Syria
+G1	ON864376.1	ref:unlabelled	Syria
+G1	OP186933.1	ref:unlabelled	China
+G1	OP256858.1	ref:unlabelled	United States
+G1	OP256859.1	ref:unlabelled	United States
+G1	OP256860.1	ref:unlabelled	United States
+G1	OP256861.1	ref:unlabelled	United States
+G1	OP256862.1	ref:unlabelled	United States
+G1	OP256863.1	ref:unlabelled	United States
+G1	OP256864.1	ref:unlabelled	United States
+G1	OP256865.1	ref:unlabelled	United States
+G1	OP256866.1	ref:unlabelled	United States
+G1	OP256867.1	ref:unlabelled	United States
+G1	OP256868.1	ref:unlabelled	United States
+G1	OP256869.1	ref:unlabelled	United States
+G1	OP256870.1	ref:unlabelled	United States
+G1	OP256871.1	ref:unlabelled	United States
+G1	OP256872.1	ref:unlabelled	United States
+G1	OP256873.1	ref:unlabelled	United States
+G1	OP256874.1	ref:unlabelled	United States
+G1	OP256875.1	ref:unlabelled	United States
+G1	OP256876.1	ref:unlabelled	United States
+G1	OP256877.1	ref:unlabelled	United States
+G1	OP256878.1	ref:unlabelled	United States
+G1	OP256879.1	ref:unlabelled	United States
+G1	OP256880.1	ref:unlabelled	United States
+G1	OP256881.1	ref:unlabelled	United States
+G1	OP256882.1	ref:unlabelled	United States
+G1	OP256883.1	ref:unlabelled	United States
+G1	OP256884.1	ref:unlabelled	United States
+G1	OP256885.1	ref:unlabelled	United States
+G1	OP293347.1	ref:unlabelled	China
+G1	OP428639.1	ref:unlabelled	Spain
+G1	OP428640.1	ref:unlabelled	Spain
+G1	OP751941.1	ref:unlabelled	China
+G1	OP751942.1	ref:unlabelled	China
+G1	OP776635.1	ref:unlabelled	China
+G1	OP779377.1	ref:unlabelled	China
+G1	OP806249.1	ref:unlabelled	China
+G1	OP806250.1	ref:unlabelled	China
+G1	OP806251.1	ref:unlabelled	China
+G1	OP806252.1	ref:unlabelled	China
+G1	OP806253.1	ref:unlabelled	China
+G1	OQ428182.1	ref:unlabelled	China
+G1	OQ466365.1	ref:unlabelled	Mexico
+G1	OQ466368.1	ref:unlabelled	Mexico
+G1	OQ466372.1	ref:unlabelled	Mexico
+G1	OR473055.1	ref:unlabelled	Italy
+G1	OR473056.1	ref:unlabelled	Italy
+G1	OR670949.1	ref:unlabelled	China
+G1	PP259079.1	ref:unlabelled	China
+G1	PP259080.1	ref:unlabelled	China
+G1	PP274946.1	ref:unlabelled	China
+G1	PP438339.1	ref:unlabelled	China
+G1	PP438340.1	ref:unlabelled	China
+G1	PP438341.1	ref:unlabelled	China
+G1	PP438342.1	ref:unlabelled	China
+G1	PP438343.1	ref:unlabelled	China
+G1	PP438344.1	ref:unlabelled	China
+G1	PP438345.1	ref:unlabelled	China
+G1	PP438346.1	ref:unlabelled	China
+G1	PP438347.1	ref:unlabelled	China
+G1	PP438349.1	ref:unlabelled	China
+G1	PP438353.1	ref:unlabelled	China
+G1	PP438354.1	ref:unlabelled	China
+G1	PP438356.1	ref:unlabelled	China
+G1	PP438358.1	ref:unlabelled	China
+G1	PP438359.1	ref:unlabelled	China
+G1	PP438360.1	ref:unlabelled	China
+G1	PP438362.1	ref:unlabelled	China
+G1	PP438363.1	ref:unlabelled	China
+G1	PP505780.1	ref:unlabelled	United States
+G1	PP737594.1	ref:unlabelled	China
+G1	PP887632.1	ref:unlabelled	Spain
+G1	PP968755.1	ref:unlabelled	China
+G1	PP968756.1	ref:unlabelled	China
+G1	PQ243594.1	ref:unlabelled	China
+G1	PQ553452.1	ref:unlabelled	Pakistan
+G1	PQ554518.1	ref:unlabelled	United States
+G1	PQ554519.1	ref:unlabelled	United States
+G1	PQ554520.1	ref:unlabelled	United States
+G1	PQ585843.1	ref:unlabelled	China
+G1	PQ586085.1	ref:unlabelled	Fiji
+G1	PQ873011.1	ref:unlabelled	Italy
+G1	PV299594.1	ref:unlabelled	China
+G1	PV299597.1	ref:unlabelled	China
+G1	PV424234.1	ref:unlabelled	China
+G1	PV424236.1	ref:unlabelled	China
+G1	PV424237.1	ref:unlabelled	China
+G1	PV524637.1	ref:unlabelled	South Korea
+G1	PV524639.1	ref:unlabelled	South Korea
+G1	PV524641.1	ref:unlabelled	South Korea
+G1	PV524646.1	ref:unlabelled	South Korea
+G1	PV524648.1	ref:unlabelled	South Korea
+G1	PV524649.1	ref:unlabelled	South Korea
+G1	PV871624.1	ref:unlabelled	China
+G1	PV929676.1	ref:unlabelled	China
+G1	PV946920.1	ref:unlabelled	China
+G1	PV991071.1	ref:unlabelled	China
+G1	PX425771.1	ref:unlabelled	Vietnam
+G1	PX513837.1	ref:unlabelled	Brazil
+G1	PX633046.1	ref:unlabelled	United States
+G2	KG5__KG5_ON982202.1	KR:KG5	South Korea
+G2	KG5__KG5_ON982204.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644918.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644919.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644920.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644921.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644922.1	KR:KG5	South Korea
+G2	KG5__KG5_OR644925.1	KR:KG5	South Korea
+G2	KG5__KG5_PP179283.1	KR:KG5	South Korea
+G2	KG5__KG5_PP179286.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982201.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982205.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982206.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982207.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982208.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982209.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982210.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982211.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982212.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982213.1	KR:KG5	South Korea
+G2	KG6__KG6_ON982214.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644913.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644914.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644915.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644916.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644924.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644928.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644936.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644937.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644938.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644940.1	KR:KG5	South Korea
+G2	KG6__KG6_OR644941.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179273.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179276.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179279.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179282.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179284.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179285.1	KR:KG5	South Korea
+G2	KG6__KG6_PP179288.1	KR:KG5	South Korea
+G2	AB014346.1	ref:Mild	unknown
+G2	AB014347.1	ref:Mild	unknown
+G2	AB116632.1	ref:Mild	Japan
+G2	AB116633.1	ref:Mild	Japan
+G2	AB116634.1	ref:Mild	Japan
+G2	AB116635.1	ref:Mild	Japan
+G2	AB116636.1	ref:Mild	Japan
+G2	AB439842.1	ref:Mild	Japan
+G2	AB921568.1	ref:Mild	Japan
+G2	AF071228.1	ref:Mild	Spain
+G2	AF105975.1	ref:Mild	unknown
+G2	AJ519441.1	ref:Mild	Spain
+G2	AJ865337.2	ref:Mild	Reunion
+G2	DI370121.1	ref:unlabelled	unknown
+G2	DI370161.1	ref:unlabelled	unknown
+G2	DI370166.1	ref:unlabelled	unknown
+G2	DI370167.1	ref:unlabelled	unknown
+G2	DI370174.1	ref:unlabelled	unknown
+G2	GQ861427.1	ref:Mild	Jordan
+G2	HF548825.1	ref:Mild	Sweden
+G2	KF477277.1	ref:unlabelled	Venezuela
+G2	KJ913682.1	ref:Mild	Dominican Republic
+G2	KJ913683.1	ref:Mild	Dominican Republic
+G2	LC790476.1	ref:unlabelled	Japan
+G2	MF766109.1	ref:unlabelled	Jordan
+G2	MG930477.1	ref:unlabelled	Jordan
+G2	MG930479.1	ref:unlabelled	Jordan
+G2	MT583814.1	ref:unlabelled	Iraq
+G2	OL444941.1	ref:unlabelled	Israel
+G2	OM925536.1	ref:unlabelled	Iraq
+G2	ON864377.1	ref:unlabelled	Syria
+G2	ON864379.1	ref:unlabelled	Syria
+G2	ON864381.1	ref:unlabelled	Syria
+G2	OP771625.1	ref:unlabelled	Iraq
+G2	PV524644.1	ref:unlabelled	South Korea
+G2	PX375450.1	ref:unlabelled	South Korea
+G3	KG4__KG4_D10	KR:KG4	South Korea
+G3	KG4__KG4_D12	KR:KG4	South Korea
+G3	KG4__KG4_D19	KR:KG4	South Korea
+G3	KG4__KG4_D21	KR:KG4	South Korea
+G3	KG4__KG4_D23	KR:KG4	South Korea
+G3	KG4__KG4_D29	KR:KG4	South Korea
+G3	KG4__KG4_D3	KR:KG4	South Korea
+G3	KG4__KG4_D32	KR:KG4	South Korea
+G3	KG4__KG4_D39	KR:KG4	South Korea
+G3	KG4__KG4_D6	KR:KG4	South Korea
+G3	KG4__KG4_D7	KR:KG4	South Korea
+G3	KG4__KG4_D8	KR:KG4	South Korea
+G3	KG4__KG4_IP15	KR:KG4	South Korea
+G3	KG4__KG4_IP18	KR:KG4	South Korea
+G3	KG4__KG4_IP29	KR:KG4	South Korea
+G3	KG4__KG4_IP30	KR:KG4	South Korea
+G3	KG4__KG4_IP33	KR:KG4	South Korea
+G3	KG4__KG4_IP35	KR:KG4	South Korea
+G3	KG4__KG4_IP36	KR:KG4	South Korea
+G3	KG4__KG4_IP38	KR:KG4	South Korea
+G3	KG4__KG4_IP40	KR:KG4	South Korea
+G3	KG4__KG4_IP42	KR:KG4	South Korea
+G3	KG4__KG4_IP43	KR:KG4	South Korea
+G3	KG4__KG4_IP44	KR:KG4	South Korea
+G3	KG4__KG4_IP58	KR:KG4	South Korea
+G3	KG4__KG4_IP59	KR:KG4	South Korea
+G3	KG4__KG4_IP71	KR:KG4	South Korea
+G3	KG4__KG4_TK15	KR:KG4	South Korea
+G3	KG4__KG4_TK17	KR:KG4	South Korea
+G3	KG4__KG4_TK18	KR:KG4	South Korea
+G3	KG4__KG4_TK25	KR:KG4	South Korea
+G3	KG4__KG4_TK27	KR:KG4	South Korea
+G3	KG4__KG4_TK28	KR:KG4	South Korea
+G3	KG4__KG4_TK39	KR:KG4	South Korea
+G3	KG4__KG4_TK4	KR:KG4	South Korea
+G3	KG4__KG4_TK40	KR:KG4	South Korea
+G3	KG4__KG4_TK43	KR:KG4	South Korea
+G3	KG4__KG4_TK5	KR:KG4	South Korea
+G3	REC__rec_IP11	KR:REC	South Korea
+G3	REC__rec_IP5	KR:REC	South Korea
+G3	REC__rec_IP60	KR:REC	South Korea
+G3	REC__rec_IP61	KR:REC	South Korea
+G3	REC__rec_IP62	KR:REC	South Korea
+G3	REC__rec_IP63	KR:REC	South Korea
+G3	REC__rec_TK3	KR:REC	South Korea
+G3	REC__rec_TK33	KR:REC	South Korea
+G3	REC__rec_TK35	KR:REC	South Korea
+G3	REC__rec_TK36	KR:REC	South Korea
+G3	REC__rec_TK45	KR:REC	South Korea
+G3	REC__rec_TK46	KR:REC	South Korea
+G3	REC__rec_TK48	KR:REC	South Korea
+G3	REC__rec_TK6	KR:REC	South Korea
+G3	LC202091.1	ref:Mild	Japan
+G3	LC917502.1	JP:Rec71	Japan
+G3	LC917503.1	JP:Rec103	Japan
+G3	PP179290.1	ref:unlabelled	South Korea
+G3	PV524638.1	ref:unlabelled	South Korea
+G3	PV524640.1	ref:unlabelled	South Korea
+G3	PV524642.1	ref:unlabelled	South Korea
+G3	PV524643.1	ref:unlabelled	South Korea
+G3	PV524645.1	ref:unlabelled	South Korea
+G3	PV524647.1	ref:unlabelled	South Korea
+G3	PV524650.1	ref:unlabelled	South Korea
+G4	DI370158.1	ref:unlabelled	unknown
+G4	FJ956703.1	ref:unlabelled	Oman
+G4	FJ956704.1	ref:unlabelled	Oman
+G4	GU076441.1	ref:unlabelled	Iran
+G4	GU076450.1	ref:unlabelled	Iran
+G4	GU076451.1	ref:unlabelled	Iran
+G4	GU076452.1	ref:unlabelled	Iran
+G4	GU076453.1	ref:unlabelled	Iran
+G4	HE819240.1	ref:unlabelled	Oman
+G4	HE819241.1	ref:unlabelled	Oman
+G4	HE819242.1	ref:unlabelled	Oman
+G4	HE819245.1	ref:unlabelled	Oman
+G4	HG941642.1	ref:unlabelled	Oman
+G4	HG969254.1	ref:unlabelled	Oman
+G4	JN604486.1	ref:unlabelled	Oman
+G4	JN604487.1	ref:unlabelled	Oman
+G4	JQ928346.1	ref:unlabelled	Iran
+G4	KF229721.1	ref:unlabelled	Oman
+G4	KF229722.1	ref:unlabelled	Oman
+G4	KF229723.1	ref:unlabelled	Oman
+G4	KT990213.1	ref:unlabelled	Iran
+G4	MG970362.1	ref:unlabelled	Oman
+G4	MK757238.1	ref:unlabelled	Oman
+G4	MK757241.1	ref:unlabelled	Oman
+G4	MK757243.1	ref:unlabelled	Oman
+G4	MT800837.1	ref:unlabelled	Pakistan
+G4	OQ319125.1	ref:unlabelled	Iran
+G4	OQ319127.1	ref:unlabelled	Iran
+G4	OR427292.1	ref:unlabelled	Iran
+G4	PP948750.1	ref:unlabelled	Oman
+G4	PP948751.1	ref:unlabelled	Oman
+G4	PP948752.1	ref:unlabelled	Oman
+G4	PP948753.1	ref:unlabelled	Oman
+G4	PP948754.1	ref:unlabelled	Oman
+G4	PP948755.1	ref:unlabelled	Oman
+G4	PP948756.1	ref:unlabelled	Oman
+G4	PP948757.1	ref:unlabelled	Oman
+G4	PP948759.1	ref:unlabelled	Oman
+G4	PP948760.1	ref:unlabelled	Oman
+G5	JF451352.1	ref:unlabelled	Kuwait
+G5	KJ830841.1	ref:unlabelled	Kuwait
+G5	KJ830842.1	ref:unlabelled	Kuwait
+G5	KR108214.1	ref:unlabelled	Kuwait
+G5	KY022525.1	ref:unlabelled	Kuwait
+G5	MN397779.1	ref:unlabelled	Saudi Arabia
+G5	MN397780.1	ref:unlabelled	Saudi Arabia
+G5	OL890666.1	ref:unlabelled	Kuwait
+G5	OL890668.1	ref:unlabelled	Kuwait
+G5	OL890669.1	ref:unlabelled	Kuwait
+G5	OL890670.1	ref:unlabelled	Kuwait
+G5	OL890671.1	ref:unlabelled	Kuwait
+G5	OL890672.1	ref:unlabelled	Kuwait
+G5	OL890676.1	ref:unlabelled	Kuwait
+G5	OL890678.1	ref:unlabelled	Kuwait
+G5	OL890680.1	ref:unlabelled	Kuwait
+G5	OM691683.1	ref:unlabelled	Kuwait
+G5	OM691685.1	ref:unlabelled	Kuwait
+G5	OM691686.1	ref:unlabelled	Kuwait
+G5	OM691689.1	ref:unlabelled	Kuwait
+G5	OM925529.1	ref:unlabelled	Iraq
+G5	OM925532.1	ref:unlabelled	Iraq
+G5	ON756221.1	ref:unlabelled	Saudi Arabia
+G5	PP869781.1	ref:unlabelled	Kuwait
+G5	PP869782.1	ref:unlabelled	Kuwait
+G5	PP869783.1	ref:unlabelled	Kuwait
+G5	PP869786.1	ref:unlabelled	Kuwait
+G5	PP869787.1	ref:unlabelled	Kuwait
+G5	PP869789.1	ref:unlabelled	Kuwait
+G6	HE819243.1	ref:unlabelled	Oman
+G6	HG941640.1	ref:unlabelled	Oman
+G6	HG941649.1	ref:unlabelled	Oman
+G6	HG941651.1	ref:unlabelled	Oman
+G6	HG969198.1	ref:unlabelled	Oman
+G6	HG969207.1	ref:unlabelled	unknown
+G6	HG969266.1	ref:unlabelled	Oman
+G6	HG969272.1	ref:unlabelled	Oman
+G6	HG969283.1	ref:unlabelled	Oman
+G6	JN604484.1	ref:unlabelled	Oman
+G6	KF229726.1	ref:unlabelled	Oman
+G7	EU635776.1	ref:unlabelled	Iran
+G7	GU076448.1	ref:unlabelled	Iran
+G7	GU076449.1	ref:unlabelled	Iran
+G7	KF435137.1	ref:unlabelled	Saudi Arabia
+G7	MH745750.1	ref:unlabelled	Oman
+G7	MH745751.1	ref:unlabelled	Oman
+G7	OQ319123.1	ref:unlabelled	Iran
+G7	OQ319126.1	ref:unlabelled	Iran
+G7	OQ319130.1	ref:unlabelled	Iran
+G8	MT969010.1	ref:unlabelled	China
+G8	OM677619.1	ref:unlabelled	China
+G8	OP751943.1	ref:unlabelled	China
+G8	OQ190458.1	ref:unlabelled	China
+G8	OQ753876.1	ref:unlabelled	China
+G8	PP259078.1	ref:unlabelled	China
+G8	PP438350.1	ref:unlabelled	China
+G8	PP438357.1	ref:unlabelled	China
+G8	PV613242.1	ref:unlabelled	China
+G9	MT800821.1	ref:unlabelled	Pakistan
+G9	MT800822.1	ref:unlabelled	Pakistan
+G9	MT800823.1	ref:unlabelled	Pakistan
+G9	MT800824.1	ref:unlabelled	Pakistan
+G9	MT800838.1	ref:unlabelled	Pakistan
+G9	MT800839.1	ref:unlabelled	Pakistan
+G9	MT800840.1	ref:unlabelled	Pakistan
+G10	PP438351.1	ref:unlabelled	China
+G10	PP438352.1	ref:unlabelled	China
+G10	PP438355.1	ref:unlabelled	China
+G10	PP438361.1	ref:unlabelled	China
+G10	PV299595.1	ref:unlabelled	China
+G10	PV299596.1	ref:unlabelled	China
+G11	MN966548.1	ref:unlabelled	China
+G11	MN966550.1	ref:unlabelled	China
+G11	PV929675.1	ref:unlabelled	China
+G11	PV946919.1	ref:unlabelled	China
+G11	PV946921.1	ref:unlabelled	China
+G12	OM691678.1	ref:unlabelled	Kuwait
+G12	OM691680.1	ref:unlabelled	Kuwait
+G12	OM691682.1	ref:unlabelled	Kuwait
+G12	OM691688.1	ref:unlabelled	Kuwait
+G12	OM691690.1	ref:unlabelled	Kuwait
+G13	GU076454.1	ref:unlabelled	Iran
+G13	OR865126.1	ref:unlabelled	Saudi Arabia
+G13	OR865127.1	ref:unlabelled	Saudi Arabia
+G13	PV645670.1	ref:unlabelled	Saudi Arabia
+G14	KY825714.1	ref:unlabelled	Iran
+G14	MF536415.1	ref:unlabelled	Iran
+G14	MF996518.1	ref:unlabelled	Pakistan
+G14	MZ911862.1	ref:unlabelled	Iran
+G15	MT375610.1	ref:unlabelled	China
+G15	MW389934.1	ref:unlabelled	China
+G15	MW678599.1	ref:unlabelled	China
+G15	OQ383543.1	ref:unlabelled	China
+G16	OL416209.1	ref:unlabelled	Saudi Arabia
+G16	OL416210.1	ref:unlabelled	Saudi Arabia
+G16	OR865128.1	ref:unlabelled	Saudi Arabia
+G16	PV645671.1	ref:unlabelled	Saudi Arabia
+G17	EU085423.2	ref:unlabelled	Iran
+G17	GU076442.1	ref:unlabelled	Iran
+G17	GU076443.1	ref:unlabelled	Iran
+G18	KC845301.1	ref:unlabelled	Saudi Arabia
+G18	KT033715.1	ref:unlabelled	Saudi Arabia
+G18	KT355023.1	ref:unlabelled	Saudi Arabia
+G19	KX710157.1	ref:unlabelled	Pakistan
+G19	MG210483.1	ref:unlabelled	Pakistan
+G19	MG210484.1	ref:unlabelled	Pakistan
+G20	ON756218.1	ref:unlabelled	Saudi Arabia
+G20	ON756219.1	ref:unlabelled	Saudi Arabia
+G20	ON756220.1	ref:unlabelled	Saudi Arabia
+G21	AJ132711.1	ref:unlabelled	unknown
+G21	MH507499.1	ref:unlabelled	Iran
+G22	AY044138.1	ref:unlabelled	unknown
+G23	DI370136.1	ref:unlabelled	unknown
+G24	DI370150.1	ref:unlabelled	unknown
+G25	DI370151.1	ref:unlabelled	unknown
+G26	DI370156.1	ref:unlabelled	unknown
+G27	KF435136.1	ref:unlabelled	Saudi Arabia
+G28	KF561125.1	ref:unlabelled	Saudi Arabia
+G29	KM435319.1	ref:unlabelled	China
+G30	MT863567.1	ref:unlabelled	China
+G31	PV752627.1	ref:unlabelled	Philippines
+G32	PV752628.1	ref:unlabelled	Philippines

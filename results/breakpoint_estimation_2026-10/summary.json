@@ -1,0 +1,39 @@
+{
+  "method": "maximum-agreement two-breakpoint scan over informative sites; support interval within 2 sites of the maximum; 1000-permutation test",
+  "candidate_region": [
+    1950,
+    2650
+  ],
+  "rows": [
+    {
+      "query": "KG4",
+      "major_parent": "TYLCV-IL",
+      "minor_parent": "HYVV AB178945",
+      "n_informative": 738,
+      "breakpoint_1": 2127,
+      "breakpoint_2": 2755,
+      "support_1_lo": 2108,
+      "support_1_hi": 2128,
+      "support_2_lo": 2755,
+      "support_2_hi": 2755,
+      "score": 690.0,
+      "perm_p": 0.001,
+      "perm_max": 462.0
+    },
+    {
+      "query": "REC",
+      "major_parent": "TYLCV-Mild",
+      "minor_parent": "TbLCV KH6",
+      "n_informative": 738,
+      "breakpoint_1": 2067,
+      "breakpoint_2": 2756,
+      "support_1_lo": 2060,
+      "support_1_hi": 2083,
+      "support_2_lo": 2756,
+      "support_2_hi": 2756,
+      "score": 694.0,
+      "perm_p": 0.001,
+      "perm_max": 390.0
+    }
+  ]
+}

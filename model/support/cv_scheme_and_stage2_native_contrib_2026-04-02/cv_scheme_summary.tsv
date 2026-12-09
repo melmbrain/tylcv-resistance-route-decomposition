@@ -1,0 +1,6 @@
+task_name	scheme	n_folds	grouping_logic	role
+stage1_group_pair_compact	group_pair_holdout	10	group-paired holdout	global wild-vs-escape screening task
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	5	cluster-aware grouped folds	escape-only subtype task
+stage3_kg3_vs_wild_route	kg3_escape_cluster_5fold	5	cluster-aware grouped folds	KG3-vs-wild route task
+direct_korean_3class_benchmark	korean_route3_cluster_5fold	5	cluster-aware grouped folds	flat internal comparator
+kg3_nested_panel_validation	kg3_nested_cluster_outer + inner exhaustive subset search	5	cluster-aware outer folds + inner subset selection	strict nested check for exploratory KG3 compact panel

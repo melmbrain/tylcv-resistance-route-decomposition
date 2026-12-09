@@ -1,0 +1,473 @@
+query	reference	identity	description
+KG4	NC_008793.1	93.036	NC_008793.1 Honeysuckle yellow vein mosaic virus-[Kagoshima], complete genome
+KG4	NC_004641.1	90.664	NC_004641.1 Tobacco leaf curl Kochi virus, complete genome
+KG4	NC_003609.1	87.454	NC_003609.1 Honeysuckle yellow vein mosaic virus, complete genome
+KG4	NC_055124.1	86.972	NC_055124.1 Honeysuckle yellow vein mosaic virus-[Japan:Miyazaki:2001] DNA, complete genome
+KG4	NC_029994.1	86.924	NC_029994.1 Tobacco leaf curl virus isolate KH6, complete genome
+KG4	NC_004654.1	85.294	NC_004654.1 Tobacco leaf curl Japan virus, complete genome
+KG4	NC_043120.1	85.0	NC_043120.1 Eupatorium yellow vein virus-[Suya] DNA, complete genome, isolate: Suya-2003
+KG4	NC_043121.1	82.07	NC_043121.1 Eupatorium yellow vein virus-[Japan: Kagawa: Tomato: 1997] DNA, complete genome
+KG4	NC_008236.1	81.919	NC_008236.1 Siegesbeckia yellow vein virus-[GD13], complete genome
+KG4	NC_010812.1	81.192	NC_010812.1 Ageratum yellow vein Hualian virus-[Taiwan:Hsinchu:tom:2003] DNA A, complete sequence
+KG4	NC_043119.1	80.961	NC_043119.1 Eupatorium yellow vein virus - [Yamaguchi] DNA, complete genome
+KG4	NC_004647.1	80.882	NC_004647.1 Tomato leaf curl Sri Lanka virus, complete genome
+KG4	NC_043418.1	80.407	NC_043418.1 Eupatorium yellow vein virus-[MNS2] complete genome, isolate Fukuoka-MNS2
+KG4	NC_004090.1	80.144	NC_004090.1 Ageratum yellow vein China virus-[Hn2] complete genome, isolate Hn2
+KG4	NC_016965.1	79.817	NC_016965.1 Tomato leaf curl Ranchi virus DNA-A, complete genome
+KG4	NC_007723.1	79.779	NC_007723.1 Tomato leaf curl Joydebpur virus DNA-A, complete genome
+KG4	NC_004614.1	79.374	NC_004614.1 Tomato leaf curl Bangladesh virus, complete genome
+KG4	NC_005807.1	79.204	NC_005807.1 Honeysuckle yellow vein virus-[UK1], complete genome
+KG4	NC_025680.1	78.957	NC_025680.1 Tomato yellow leaf curl Axarquia virus isolate Homra, complete genome
+KG4	NC_003556.1	78.957	NC_003556.1 Eupatorium yellow vein virus, complete genome
+KG4	NC_004628.1	78.799	NC_004628.1 Chilli leaf curl virus, complete genome
+KG4	NC_055134.1	78.637	NC_055134.1 Tomato leaf curl Karnataka virus 3 isolate TC235 segment DNA-A, complete sequence
+KG4	NC_004558.1	78.453	NC_004558.1 Tomato leaf curl Gujarat virus - [Varanasi] segment A, complete sequence
+KG4	NC_005842.1	78.428	NC_005842.1 Tomato leaf curl Iran virus, complete genome
+KG4	NC_011024.1	78.253	NC_011024.1 TYLCAxV-Sic1-[IT:Sic2/2:04], complete genome
+KG4	NC_004005.1	78.245	NC_004005.1 Tomato yellow leaf curl virus, complete genome
+KG4	NC_008517.1	78.085	NC_008517.1 Tomato leaf curl Pune virus, complete genome
+KG4	NC_009553.1	77.941	NC_009553.1 Tobacco leaf curl Thailand virus, complete genome
+KG4	NC_055133.1	77.939	NC_055133.1 Tomato leaf curl Karnataka virus 2 isolate TC289 segment DNA-A, complete sequence
+KG4	NC_008317.1	77.878	NC_008317.1 Siegesbeckia yellow vein Guangxi virus, complete genome
+KG4	NC_003897.1	77.757	NC_003897.1 Tomato leaf curl Karnataka virus, complete genome
+KG4	NC_005855.1	75.824	NC_005855.1 Tomato leaf curl Sudan virus - [Gezira], complete genome
+KG4	NC_004648.1	75.791	NC_004648.1 Tomato leaf curl Malaysia virus, complete genome
+KG4	NC_055132.1	75.78	NC_055132.1 Blechum yellow vein virus isolate W1, complete genome
+KG4	NC_006874.1	75.641	NC_006874.1 Tomato leaf curl Madagascar virus-Menabe [Madagascar:Morondova:2001], complete genome
+KG4	NC_028985.1	75.632	NC_028985.1 Okra leaf curl Oman virus, complete genome, isolate OK-2
+KG4	NC_038879.1	75.543	NC_038879.1 Eupatorium yellow vein virus-[SOJ3] complete genome, isolate Fukuoka-SOJ3
+KG4	NC_032118.1	75.479	NC_032118.1 Vernonia crinkle virus isolate UG7, complete sequence
+KG4	NC_010947.1	75.472	NC_010947.1 Allamanda leaf curl virus DNA-A, complete genome
+KG4	NC_012137.1	75.425	NC_012137.1 Cotton leaf curl Burewala virus - [India:Vehari:2004], complete genome
+KG4	NC_022229.1	75.275	NC_022229.1 Tomato yellow leaf curl Saudi virus isolate Hail1, complete genome
+KG4	NC_012118.1	75.226	NC_012118.1 Pedilanthus leaf curl virus-Pedilanthus [Pakistan:Multan:2004], complete genome
+KG4	NC_074893.1	75.139	NC_074893.1 Tomato leaf curl Hainan virus isolate FQ12, complete genome
+KG4	NC_038876.1	75.095	NC_038876.1 Clerodendrum golden mosaic Jiangsu virus complete DNA-A genome, isolate YX2
+KG4	NC_038901.1	75.092	NC_038901.1 Tomato leaf curl Toliara virus cp, v2, rep, c2, c3 and c4 genes, isolated in Miandrivazo, Madagasc
+KG4	NC_031466.1	74.954	NC_031466.1 Lisianthus enation leaf curl virus DNA, complete genome, isolate: BG-1
+KG4	NC_010440.1	74.954	NC_010440.1 Tomato leaf curl Mindanao virus DNA-A, complete genome
+KG4	NC_005031.1	74.953	NC_005031.1 Tomato leaf curl Java virus, complete genome
+KG4	NC_009547.1	74.861	NC_009547.1 Sida yellow vein Vietnam virus DNA-A, complete sequence
+KG4	NC_038899.1	74.818	NC_038899.1 Tomato leaf curl Namakely virus, isolate Madagascar:Namakely:2001
+KG4	NC_026761.1	74.768	NC_026761.1 Tomato enation leaf curl virus isolate TC14 segment DNA-A, complete sequence
+KG4	NC_038913.1	74.766	NC_038913.1 Ageratum yellow vein Hualian virus-[Taiwan:Hualian4:2000] segment DNA A, complete sequence
+KG4	NC_003896.1	74.721	NC_003896.1 Tomato leaf curl virus, complete genome
+KG4	NC_021341.1	74.627	NC_021341.1 Tomato yellow leaf curl Yunnan virus isolate YN2013 clone 10 segment DNA-A, complete sequence
+KG4	NC_010840.1	74.583	NC_010840.1 Tomato leaf curl Palampur virus DNA A, complete sequence
+KG4	NC_055476.1	74.48	NC_055476.1 Malvastrum yellow vein Lahore virus isolate J47, complete genome
+KG4	NC_014647.1	74.436	NC_014647.1 Malvastrum yellow vein Changa Manga virus, complete genome
+KG4	NC_008329.1	73.953	NC_008329.1 Tomato leaf curl Guangxi virus, complete genome
+KG4	NC_038472.1	73.937	NC_038472.1 Tomato leaf curl Rajasthan virus - [India:Rajasthan:2005] segment A, complete sequence
+KG4	NC_055494.1	73.81	NC_055494.1 Sweet potato leaf curl Hubei virus isolate Hubei22-2017, complete genome
+KG4	NC_008299.1	73.713	NC_008299.1 Pedilanthus leaf curl virus isolate Rahim Yar Khan 1 segment A, complete sequence
+KG4	NC_023034.1	73.626	NC_023034.1 Tomato leaf curl Gandhinagar virus isolate pToGNAX15 segment DNA-A, complete sequence
+KG4	NC_010713.1	73.585	NC_010713.1 Clerodendrum golden mosaic virus DNA-A, complete sequence
+KG4	NC_008316.1	73.585	NC_008316.1 Malvastrum leaf curl Guangdong virus, complete genome
+KG4	NC_012492.1	73.546	NC_012492.1 Tomato leaf curl Patna virus DNA-A, complete genome
+KG4	NC_030699.1	73.529	NC_030699.1 Ramie mosaic Yunnan virus isolate 4819-5 segment DNA-A, complete sequence
+KG4	NC_011096.1	73.466	NC_011096.1 Tomato leaf curl Kumasi virus segment A, complete sequence
+KG4	NC_004569.1	73.455	NC_004569.1 Tomato yellow leaf curl Malaga virus, complete genome
+KG4	NC_005347.1	73.406	NC_005347.1 Pepper yellow vein Mali virus, complete genome
+KG4	NC_002817.1	73.406	NC_002817.1 Tobacco leaf curl Zimbabwe virus, complete genome
+KG4	NC_009546.1	73.383	NC_009546.1 Mimosa yellow leaf curl virus DNA-A, complete sequence
+KG4	NC_012041.1	73.321	NC_012041.1 Bhendi yellow vein Bhubhaneswar virus DNA-A, complete genome
+KG4	NC_010238.1	73.198	NC_010238.1 Radish leaf curl virus segment A, complete sequence
+KG4	NC_055128.1	73.188	NC_055128.1 African cassava mosaic Burkina Faso virus DNA-A complete genome, isolate BF:Oua:BF127:08
+KG4	NC_038454.1	73.063	NC_038454.1 Premna leaf curl virus isolate VN7 segment DNA-A, complete sequence
+KG4	NC_004675.1	73.056	NC_004675.1 Tomato curly stunt virus, complete genome
+KG4	NC_009354.1	72.948	NC_009354.1 Sida yellow vein Madurai virus, complete genome
+KG4	NC_011309.2	72.928	NC_011309.2 Jatropha yellow mosaic virus segment DNA-A, complete sequence
+KG4	NC_004071.1	72.909	NC_004071.1 Hollyhock leaf crumple virus, complete genome
+KG4	NC_076047.1	72.83	NC_076047.1 Passion fruit leaf curl virus isolate PF1 segment DNA-A pre-coat protein (AV2), coat protein (AV1)
+KG4	NC_038455.1	72.711	NC_038455.1 Sauropus leaf curl virus isolate AFSP5e segment A, complete sequence
+KG4	NC_027215.1	72.598	NC_027215.1 Tomato yellow leaf curl Mali virus complete genome, isolate Tom-141
+KG4	NC_011135.1	72.578	NC_011135.1 Tomato leaf curl Kerala virus, complete genome
+KG4	NC_005032.1	72.302	NC_005032.1 Tomato leaf curl Philippines virus, complete genome
+KG4	NC_001932.1	72.299	NC_001932.1 Indian cassava mosaic virus DNA A, complete sequence
+KG4	NC_013639.1	72.243	NC_013639.1 Tomato leaf curl Cameroon virus - [Cameroon:Buea:Okra:2008], complete genome
+KG4	NC_005348.1	72.11	NC_005348.1 Tomato leaf curl Mali virus, complete genome
+KG4	NC_037068.1	72.093	NC_037068.1 Polygala garcinii associated virus isolate 1-1, complete genome
+KG4	NC_003828.1	72.051	NC_003828.1 Tomato yellow leaf curl Sardinia virus, complete genome
+KG4	NC_010313.1	72.029	NC_010313.1 Tomato leaf curl Ghana virus segment A, complete genome
+KG4	NC_005812.1	71.776	NC_005812.1 Tomato yellow leaf curl Kanchanaburi virus DNA A, complete sequence
+KG4	NC_007638.1	71.639	NC_007638.1 Sida leaf curl virus, complete genome
+KG4	NC_009030.1	71.636	NC_009030.1 Tomato leaf curl Arusha virus DNA-A, complete sequence
+KG4	NC_076268.1	71.612	NC_076268.1 Papaya yellow leaf curl virus isolate PSB-51 segment DNA-A, complete sequence
+KG4	NC_013019.1	71.583	NC_013019.1 Sunn hemp leaf distortion virus DNA-A, complete genome
+KG4	NC_017004.1	71.558	NC_017004.1 Cassava mosaic Madagascar virus DNA A, complete genome
+KG4	NC_038894.1	71.429	NC_038894.1 Tomato leaf curl Anjouan virus, isolate Comoros:Ouani:2004
+KG4	NC_075410.1	71.377	NC_075410.1 Tomato leaf curl Arusha virus segment DNA-A, complete sequence
+KG4	NC_028114.1	71.273	NC_028114.1 Tomato leaf curl Comoros virus complete genome, isolate Mayote:Dembeni:2003
+KG4	NC_028124.1	71.062	NC_028124.1 Vinca leaf curl virus isolate RK, complete sequence
+KG4	NC_038962.1	70.902	NC_038962.1 Jatropha leaf curl Gujarat virus, complete genome
+KG4	NC_076485.1	70.787	NC_076485.1 Tomato leaf curl Kunene virus isolate Namibia-2019, complete genome
+KG4	NC_038972.1	70.683	NC_038972.1 VEM begomovirus 7 isolate Sp5-4, complete sequence
+KG4	NC_033779.1	70.417	NC_033779.1 Tomato leaf curl Burkina Faso virus isolate Burkina Faso:Loumbila:Tomate51B1:2013, complete genome
+KG4	NC_012206.1	70.33	NC_012206.1 Tomato leaf curl Nigeria virus-[Nigeria:2006], complete genome
+KG4	NC_004655.1	70.037	NC_004655.1 East African cassava mosaic Zanzibar virus DNA-A, complete genome
+REC	NC_029994.1	97.496	NC_029994.1 Tobacco leaf curl virus isolate KH6, complete genome
+REC	NC_003609.1	92.129	NC_003609.1 Honeysuckle yellow vein mosaic virus, complete genome
+REC	NC_043120.1	90.811	NC_043120.1 Eupatorium yellow vein virus-[Suya] DNA, complete genome, isolate: Suya-2003
+REC	NC_043121.1	88.829	NC_043121.1 Eupatorium yellow vein virus-[Japan: Kagawa: Tomato: 1997] DNA, complete genome
+REC	NC_004654.1	87.814	NC_004654.1 Tobacco leaf curl Japan virus, complete genome
+REC	NC_055124.1	84.56	NC_055124.1 Honeysuckle yellow vein mosaic virus-[Japan:Miyazaki:2001] DNA, complete genome
+REC	NC_004647.1	82.94	NC_004647.1 Tomato leaf curl Sri Lanka virus, complete genome
+REC	NC_008793.1	82.523	NC_008793.1 Honeysuckle yellow vein mosaic virus-[Kagoshima], complete genome
+REC	NC_003556.1	81.588	NC_003556.1 Eupatorium yellow vein virus, complete genome
+REC	NC_010812.1	81.307	NC_010812.1 Ageratum yellow vein Hualian virus-[Taiwan:Hsinchu:tom:2003] DNA A, complete sequence
+REC	NC_043119.1	81.193	NC_043119.1 Eupatorium yellow vein virus - [Yamaguchi] DNA, complete genome
+REC	NC_043418.1	81.047	NC_043418.1 Eupatorium yellow vein virus-[MNS2] complete genome, isolate Fukuoka-MNS2
+REC	NC_008236.1	80.755	NC_008236.1 Siegesbeckia yellow vein virus-[GD13], complete genome
+REC	NC_004090.1	80.249	NC_004090.1 Ageratum yellow vein China virus-[Hn2] complete genome, isolate Hn2
+REC	NC_005807.1	80.18	NC_005807.1 Honeysuckle yellow vein virus-[UK1], complete genome
+REC	NC_008317.1	79.93	NC_008317.1 Siegesbeckia yellow vein Guangxi virus, complete genome
+REC	NC_004641.1	79.676	NC_004641.1 Tobacco leaf curl Kochi virus, complete genome
+REC	NC_012118.1	79.492	NC_012118.1 Pedilanthus leaf curl virus-Pedilanthus [Pakistan:Multan:2004], complete genome
+REC	NC_016965.1	79.279	NC_016965.1 Tomato leaf curl Ranchi virus DNA-A, complete genome
+REC	NC_009553.1	78.467	NC_009553.1 Tobacco leaf curl Thailand virus, complete genome
+REC	NC_055134.1	78.198	NC_055134.1 Tomato leaf curl Karnataka virus 3 isolate TC235 segment DNA-A, complete sequence
+REC	NC_004558.1	78.198	NC_004558.1 Tomato leaf curl Gujarat virus - [Varanasi] segment A, complete sequence
+REC	NC_003897.1	78.142	NC_003897.1 Tomato leaf curl Karnataka virus, complete genome
+REC	NC_028985.1	77.939	NC_028985.1 Okra leaf curl Oman virus, complete genome, isolate OK-2
+REC	NC_007723.1	77.917	NC_007723.1 Tomato leaf curl Joydebpur virus DNA-A, complete genome
+REC	NC_010440.1	77.455	NC_010440.1 Tomato leaf curl Mindanao virus DNA-A, complete genome
+REC	NC_055132.1	77.314	NC_055132.1 Blechum yellow vein virus isolate W1, complete genome
+REC	NC_008517.1	77.215	NC_008517.1 Tomato leaf curl Pune virus, complete genome
+REC	NC_031466.1	76.812	NC_031466.1 Lisianthus enation leaf curl virus DNA, complete genome, isolate: BG-1
+REC	NC_004614.1	76.607	NC_004614.1 Tomato leaf curl Bangladesh virus, complete genome
+REC	NC_002817.1	76.588	NC_002817.1 Tobacco leaf curl Zimbabwe virus, complete genome
+REC	NC_005842.1	76.523	NC_005842.1 Tomato leaf curl Iran virus, complete genome
+REC	NC_004628.1	76.46	NC_004628.1 Chilli leaf curl virus, complete genome
+REC	NC_038454.1	76.225	NC_038454.1 Premna leaf curl virus isolate VN7 segment DNA-A, complete sequence
+REC	NC_004648.1	76.138	NC_004648.1 Tomato leaf curl Malaysia virus, complete genome
+REC	NC_012041.1	76.103	NC_012041.1 Bhendi yellow vein Bhubhaneswar virus DNA-A, complete genome
+REC	NC_005032.1	75.893	NC_005032.1 Tomato leaf curl Philippines virus, complete genome
+REC	NC_008329.1	75.666	NC_008329.1 Tomato leaf curl Guangxi virus, complete genome
+REC	NC_038913.1	75.636	NC_038913.1 Ageratum yellow vein Hualian virus-[Taiwan:Hualian4:2000] segment DNA A, complete sequence
+REC	NC_009030.1	75.543	NC_009030.1 Tomato leaf curl Arusha virus DNA-A, complete sequence
+REC	NC_012137.1	75.419	NC_012137.1 Cotton leaf curl Burewala virus - [India:Vehari:2004], complete genome
+REC	NC_055133.1	75.355	NC_055133.1 Tomato leaf curl Karnataka virus 2 isolate TC289 segment DNA-A, complete sequence
+REC	NC_021341.1	75.226	NC_021341.1 Tomato yellow leaf curl Yunnan virus isolate YN2013 clone 10 segment DNA-A, complete sequence
+REC	NC_011024.1	75.181	NC_011024.1 TYLCAxV-Sic1-[IT:Sic2/2:04], complete genome
+REC	NC_032118.1	75.143	NC_032118.1 Vernonia crinkle virus isolate UG7, complete sequence
+REC	NC_004005.1	75.089	NC_004005.1 Tomato yellow leaf curl virus, complete genome
+REC	NC_004675.1	75.0	NC_004675.1 Tomato curly stunt virus, complete genome
+REC	NC_009546.1	74.64	NC_009546.1 Mimosa yellow leaf curl virus DNA-A, complete sequence
+REC	NC_022229.1	74.592	NC_022229.1 Tomato yellow leaf curl Saudi virus isolate Hail1, complete genome
+REC	NC_038876.1	74.535	NC_038876.1 Clerodendrum golden mosaic Jiangsu virus complete DNA-A genome, isolate YX2
+REC	NC_013639.1	74.212	NC_013639.1 Tomato leaf curl Cameroon virus - [Cameroon:Buea:Okra:2008], complete genome
+REC	NC_023034.1	74.199	NC_023034.1 Tomato leaf curl Gandhinagar virus isolate pToGNAX15 segment DNA-A, complete sequence
+REC	NC_005031.1	74.182	NC_005031.1 Tomato leaf curl Java virus, complete genome
+REC	NC_009354.1	74.081	NC_009354.1 Sida yellow vein Madurai virus, complete genome
+REC	NC_004569.1	73.921	NC_004569.1 Tomato yellow leaf curl Malaga virus, complete genome
+REC	NC_007638.1	73.866	NC_007638.1 Sida leaf curl virus, complete genome
+REC	NC_025680.1	73.732	NC_025680.1 Tomato yellow leaf curl Axarquia virus isolate Homra, complete genome
+REC	NC_006874.1	73.646	NC_006874.1 Tomato leaf curl Madagascar virus-Menabe [Madagascar:Morondova:2001], complete genome
+REC	NC_010238.1	73.609	NC_010238.1 Radish leaf curl virus segment A, complete sequence
+REC	NC_076047.1	73.529	NC_076047.1 Passion fruit leaf curl virus isolate PF1 segment DNA-A pre-coat protein (AV2), coat protein (AV1)
+REC	NC_012492.1	73.443	NC_012492.1 Tomato leaf curl Patna virus DNA-A, complete genome
+REC	NC_055476.1	73.432	NC_055476.1 Malvastrum yellow vein Lahore virus isolate J47, complete genome
+REC	NC_038472.1	73.381	NC_038472.1 Tomato leaf curl Rajasthan virus - [India:Rajasthan:2005] segment A, complete sequence
+REC	NC_008316.1	73.321	NC_008316.1 Malvastrum leaf curl Guangdong virus, complete genome
+REC	NC_055128.1	73.285	NC_055128.1 African cassava mosaic Burkina Faso virus DNA-A complete genome, isolate BF:Oua:BF127:08
+REC	NC_011309.2	73.175	NC_011309.2 Jatropha yellow mosaic virus segment DNA-A, complete sequence
+REC	NC_038879.1	73.056	NC_038879.1 Eupatorium yellow vein virus-[SOJ3] complete genome, isolate Fukuoka-SOJ3
+REC	NC_003896.1	73.042	NC_003896.1 Tomato leaf curl virus, complete genome
+REC	NC_076485.1	72.968	NC_076485.1 Tomato leaf curl Kunene virus isolate Namibia-2019, complete genome
+REC	NC_011096.1	72.928	NC_011096.1 Tomato leaf curl Kumasi virus segment A, complete sequence
+REC	NC_038455.1	72.89	NC_038455.1 Sauropus leaf curl virus isolate AFSP5e segment A, complete sequence
+REC	NC_014647.1	72.844	NC_014647.1 Malvastrum yellow vein Changa Manga virus, complete genome
+REC	NC_074893.1	72.81	NC_074893.1 Tomato leaf curl Hainan virus isolate FQ12, complete genome
+REC	NC_026761.1	72.794	NC_026761.1 Tomato enation leaf curl virus isolate TC14 segment DNA-A, complete sequence
+REC	NC_038899.1	72.711	NC_038899.1 Tomato leaf curl Namakely virus, isolate Madagascar:Namakely:2001
+REC	NC_011135.1	72.645	NC_011135.1 Tomato leaf curl Kerala virus, complete genome
+REC	NC_010947.1	72.56	NC_010947.1 Allamanda leaf curl virus DNA-A, complete genome
+REC	NC_009547.1	72.464	NC_009547.1 Sida yellow vein Vietnam virus DNA-A, complete sequence
+REC	NC_037068.1	72.426	NC_037068.1 Polygala garcinii associated virus isolate 1-1, complete genome
+REC	NC_004618.1	72.376	NC_004618.1 Chayote yellow mosaic virus, complete genome
+REC	NC_038901.1	72.321	NC_038901.1 Tomato leaf curl Toliara virus cp, v2, rep, c2, c3 and c4 genes, isolated in Miandrivazo, Madagasc
+REC	NC_010313.1	72.313	NC_010313.1 Tomato leaf curl Ghana virus segment A, complete genome
+REC	NC_055494.1	72.243	NC_055494.1 Sweet potato leaf curl Hubei virus isolate Hubei22-2017, complete genome
+REC	NC_019034.1	72.232	NC_019034.1 Jatropha mosaic Nigerian virus isolate 2 segment DNA-A, complete sequence
+REC	NC_012206.1	72.222	NC_012206.1 Tomato leaf curl Nigeria virus-[Nigeria:2006], complete genome
+REC	NC_008299.1	72.122	NC_008299.1 Pedilanthus leaf curl virus isolate Rahim Yar Khan 1 segment A, complete sequence
+REC	NC_031760.1	72.097	NC_031760.1 Cotton leaf curl virus isolate Faz-14, complete genome
+REC	NC_005855.1	72.0	NC_005855.1 Tomato leaf curl Sudan virus - [Gezira], complete genome
+REC	NC_005348.1	71.971	NC_005348.1 Tomato leaf curl Mali virus, complete genome
+REC	NC_014645.1	71.927	NC_014645.1 Ageratum leaf curl Cameroon virus, complete genome
+REC	NC_004655.1	71.904	NC_004655.1 East African cassava mosaic Zanzibar virus DNA-A, complete genome
+REC	NC_014745.1	71.892	NC_014745.1 Okra leaf curl Cameroon virus, complete genome
+REC	NC_030699.1	71.715	NC_030699.1 Ramie mosaic Yunnan virus isolate 4819-5 segment DNA-A, complete sequence
+REC	NC_005812.1	71.715	NC_005812.1 Tomato yellow leaf curl Kanchanaburi virus DNA A, complete sequence
+REC	NC_002510.1	71.712	NC_002510.1 Cotton leaf curl Gezira virus, complete genome
+REC	NC_038444.1	71.634	NC_038444.1 Cotton leaf curl Gezira virus-[Cotton] A component, complete genome
+REC	NC_003828.1	71.634	NC_003828.1 Tomato yellow leaf curl Sardinia virus, complete genome
+REC	NC_038972.1	71.583	NC_038972.1 VEM begomovirus 7 isolate Sp5-4, complete sequence
+REC	NC_001932.1	71.569	NC_001932.1 Indian cassava mosaic virus DNA A, complete sequence
+REC	NC_076268.1	71.558	NC_076268.1 Papaya yellow leaf curl virus isolate PSB-51 segment DNA-A, complete sequence
+REC	NC_028124.1	71.455	NC_028124.1 Vinca leaf curl virus isolate RK, complete sequence
+REC	NC_006876.1	71.429	NC_006876.1 Tomato leaf curl Mayotte virus, complete genome
+REC	NC_033779.1	71.351	NC_033779.1 Tomato leaf curl Burkina Faso virus isolate Burkina Faso:Loumbila:Tomate51B1:2013, complete genome
+REC	NC_013019.1	71.301	NC_013019.1 Sunn hemp leaf distortion virus DNA-A, complete genome
+REC	NC_003199.1	71.136	NC_003199.1 Cotton leaf curl Multan virus segment A, complete sequence
+REC	NC_038962.1	70.962	NC_038962.1 Jatropha leaf curl Gujarat virus, complete genome
+REC	NC_038466.1	70.956	NC_038466.1 Sweet potato mosaic virus - [Brazil:Brasilia1:2007] isolate BR:BSB1, complete genome
+REC	NC_010713.1	70.956	NC_010713.1 Clerodendrum golden mosaic virus DNA-A, complete sequence
+REC	NC_010840.1	70.652	NC_010840.1 Tomato leaf curl Palampur virus DNA A, complete sequence
+REC	NC_004071.1	70.631	NC_004071.1 Hollyhock leaf crumple virus, complete genome
+REC	NC_038992.1	70.588	NC_038992.1 Sida golden yellow spot virus isolate BR:Sab889:10, complete sequence
+REC	NC_017004.1	70.536	NC_017004.1 Cassava mosaic Madagascar virus DNA A, complete genome
+REC	NC_005347.1	70.43	NC_005347.1 Pepper yellow vein Mali virus, complete genome
+REC	NC_027215.1	70.125	NC_027215.1 Tomato yellow leaf curl Mali virus complete genome, isolate Tom-141
+KG1	NC_004005.1	98.074	NC_004005.1 Tomato yellow leaf curl virus, complete genome
+KG1	NC_025680.1	97.5	NC_025680.1 Tomato yellow leaf curl Axarquia virus isolate Homra, complete genome
+KG1	NC_011024.1	97.148	NC_011024.1 TYLCAxV-Sic1-[IT:Sic2/2:04], complete genome
+KG1	NC_007723.1	82.554	NC_007723.1 Tomato leaf curl Joydebpur virus DNA-A, complete genome
+KG1	NC_004090.1	80.686	NC_004090.1 Ageratum yellow vein China virus-[Hn2] complete genome, isolate Hn2
+KG1	NC_004641.1	79.554	NC_004641.1 Tobacco leaf curl Kochi virus, complete genome
+KG1	NC_026761.1	79.444	NC_026761.1 Tomato enation leaf curl virus isolate TC14 segment DNA-A, complete sequence
+KG1	NC_028985.1	79.228	NC_028985.1 Okra leaf curl Oman virus, complete genome, isolate OK-2
+KG1	NC_010812.1	79.035	NC_010812.1 Ageratum yellow vein Hualian virus-[Taiwan:Hsinchu:tom:2003] DNA A, complete sequence
+KG1	NC_055134.1	78.793	NC_055134.1 Tomato leaf curl Karnataka virus 3 isolate TC235 segment DNA-A, complete sequence
+KG1	NC_008236.1	78.662	NC_008236.1 Siegesbeckia yellow vein virus-[GD13], complete genome
+KG1	NC_003896.1	78.456	NC_003896.1 Tomato leaf curl virus, complete genome
+KG1	NC_010238.1	78.245	NC_010238.1 Radish leaf curl virus segment A, complete sequence
+KG1	NC_004614.1	78.136	NC_004614.1 Tomato leaf curl Bangladesh virus, complete genome
+KG1	NC_016965.1	78.058	NC_016965.1 Tomato leaf curl Ranchi virus DNA-A, complete genome
+KG1	NC_004628.1	77.978	NC_004628.1 Chilli leaf curl virus, complete genome
+KG1	NC_003897.1	77.978	NC_003897.1 Tomato leaf curl Karnataka virus, complete genome
+KG1	NC_003556.1	77.878	NC_003556.1 Eupatorium yellow vein virus, complete genome
+KG1	NC_043418.1	77.717	NC_043418.1 Eupatorium yellow vein virus-[MNS2] complete genome, isolate Fukuoka-MNS2
+KG1	NC_055124.1	77.536	NC_055124.1 Honeysuckle yellow vein mosaic virus-[Japan:Miyazaki:2001] DNA, complete genome
+KG1	NC_004569.1	77.321	NC_004569.1 Tomato yellow leaf curl Malaga virus, complete genome
+KG1	NC_004647.1	77.215	NC_004647.1 Tomato leaf curl Sri Lanka virus, complete genome
+KG1	NC_043119.1	76.993	NC_043119.1 Eupatorium yellow vein virus - [Yamaguchi] DNA, complete genome
+KG1	NC_043121.1	76.951	NC_043121.1 Eupatorium yellow vein virus-[Japan: Kagawa: Tomato: 1997] DNA, complete genome
+KG1	NC_004558.1	76.937	NC_004558.1 Tomato leaf curl Gujarat virus - [Varanasi] segment A, complete sequence
+KG1	NC_004654.1	76.895	NC_004654.1 Tobacco leaf curl Japan virus, complete genome
+KG1	NC_008517.1	76.855	NC_008517.1 Tomato leaf curl Pune virus, complete genome
+KG1	NC_055133.1	76.854	NC_055133.1 Tomato leaf curl Karnataka virus 2 isolate TC289 segment DNA-A, complete sequence
+KG1	NC_055476.1	76.852	NC_055476.1 Malvastrum yellow vein Lahore virus isolate J47, complete genome
+KG1	NC_043120.1	76.812	NC_043120.1 Eupatorium yellow vein virus-[Suya] DNA, complete genome, isolate: Suya-2003
+KG1	NC_006874.1	76.799	NC_006874.1 Tomato leaf curl Madagascar virus-Menabe [Madagascar:Morondova:2001], complete genome
+KG1	NC_009553.1	76.782	NC_009553.1 Tobacco leaf curl Thailand virus, complete genome
+KG1	NC_005855.1	76.77	NC_005855.1 Tomato leaf curl Sudan virus - [Gezira], complete genome
+KG1	NC_008793.1	76.74	NC_008793.1 Honeysuckle yellow vein mosaic virus-[Kagoshima], complete genome
+KG1	NC_008329.1	76.63	NC_008329.1 Tomato leaf curl Guangxi virus, complete genome
+KG1	NC_004648.1	76.588	NC_004648.1 Tomato leaf curl Malaysia virus, complete genome
+KG1	NC_008299.1	76.557	NC_008299.1 Pedilanthus leaf curl virus isolate Rahim Yar Khan 1 segment A, complete sequence
+KG1	NC_009547.1	76.525	NC_009547.1 Sida yellow vein Vietnam virus DNA-A, complete sequence
+KG1	NC_012492.1	76.503	NC_012492.1 Tomato leaf curl Patna virus DNA-A, complete genome
+KG1	NC_014647.1	76.46	NC_014647.1 Malvastrum yellow vein Changa Manga virus, complete genome
+KG1	NC_011135.1	76.396	NC_011135.1 Tomato leaf curl Kerala virus, complete genome
+KG1	NC_074893.1	76.262	NC_074893.1 Tomato leaf curl Hainan virus isolate FQ12, complete genome
+KG1	NC_005842.1	76.036	NC_005842.1 Tomato leaf curl Iran virus, complete genome
+KG1	NC_013019.1	75.906	NC_013019.1 Sunn hemp leaf distortion virus DNA-A, complete genome
+KG1	NC_028114.1	75.725	NC_028114.1 Tomato leaf curl Comoros virus complete genome, isolate Mayote:Dembeni:2003
+KG1	NC_008317.1	75.579	NC_008317.1 Siegesbeckia yellow vein Guangxi virus, complete genome
+KG1	NC_038454.1	75.543	NC_038454.1 Premna leaf curl virus isolate VN7 segment DNA-A, complete sequence
+KG1	NC_009354.1	75.37	NC_009354.1 Sida yellow vein Madurai virus, complete genome
+KG1	NC_005807.1	75.368	NC_005807.1 Honeysuckle yellow vein virus-[UK1], complete genome
+KG1	NC_011309.2	75.226	NC_011309.2 Jatropha yellow mosaic virus segment DNA-A, complete sequence
+KG1	NC_003609.1	75.224	NC_003609.1 Honeysuckle yellow vein mosaic virus, complete genome
+KG1	NC_038992.1	75.147	NC_038992.1 Sida golden yellow spot virus isolate BR:Sab889:10, complete sequence
+KG1	NC_007638.1	75.137	NC_007638.1 Sida leaf curl virus, complete genome
+KG1	NC_038913.1	75.046	NC_038913.1 Ageratum yellow vein Hualian virus-[Taiwan:Hualian4:2000] segment DNA A, complete sequence
+KG1	NC_012041.1	75.0	NC_012041.1 Bhendi yellow vein Bhubhaneswar virus DNA-A, complete genome
+KG1	NC_032118.1	74.951	NC_032118.1 Vernonia crinkle virus isolate UG7, complete sequence
+KG1	NC_023034.1	74.775	NC_023034.1 Tomato leaf curl Gandhinagar virus isolate pToGNAX15 segment DNA-A, complete sequence
+KG1	NC_038899.1	74.729	NC_038899.1 Tomato leaf curl Namakely virus, isolate Madagascar:Namakely:2001
+KG1	NC_014645.1	74.723	NC_014645.1 Ageratum leaf curl Cameroon virus, complete genome
+KG1	NC_013639.1	74.719	NC_013639.1 Tomato leaf curl Cameroon virus - [Cameroon:Buea:Okra:2008], complete genome
+KG1	NC_030699.1	74.592	NC_030699.1 Ramie mosaic Yunnan virus isolate 4819-5 segment DNA-A, complete sequence
+KG1	NC_021341.1	74.592	NC_021341.1 Tomato yellow leaf curl Yunnan virus isolate YN2013 clone 10 segment DNA-A, complete sequence
+KG1	NC_031466.1	74.589	NC_031466.1 Lisianthus enation leaf curl virus DNA, complete genome, isolate: BG-1
+KG1	NC_038876.1	74.401	NC_038876.1 Clerodendrum golden mosaic Jiangsu virus complete DNA-A genome, isolate YX2
+KG1	NC_055494.1	74.302	NC_055494.1 Sweet potato leaf curl Hubei virus isolate Hubei22-2017, complete genome
+KG1	NC_055132.1	74.217	NC_055132.1 Blechum yellow vein virus isolate W1, complete genome
+KG1	NC_022229.1	74.188	NC_022229.1 Tomato yellow leaf curl Saudi virus isolate Hail1, complete genome
+KG1	NC_005031.1	74.164	NC_005031.1 Tomato leaf curl Java virus, complete genome
+KG1	NC_076047.1	73.985	NC_076047.1 Passion fruit leaf curl virus isolate PF1 segment DNA-A pre-coat protein (AV2), coat protein (AV1)
+KG1	NC_029994.1	73.968	NC_029994.1 Tobacco leaf curl virus isolate KH6, complete genome
+KG1	NC_008316.1	73.832	NC_008316.1 Malvastrum leaf curl Guangdong virus, complete genome
+KG1	NC_010947.1	73.81	NC_010947.1 Allamanda leaf curl virus DNA-A, complete genome
+KG1	NC_003828.1	73.779	NC_003828.1 Tomato yellow leaf curl Sardinia virus, complete genome
+KG1	NC_076268.1	73.761	NC_076268.1 Papaya yellow leaf curl virus isolate PSB-51 segment DNA-A, complete sequence
+KG1	NC_028124.1	73.713	NC_028124.1 Vinca leaf curl virus isolate RK, complete sequence
+KG1	NC_005347.1	73.529	NC_005347.1 Pepper yellow vein Mali virus, complete genome
+KG1	NC_011096.1	73.519	NC_011096.1 Tomato leaf curl Kumasi virus segment A, complete sequence
+KG1	NC_004675.1	73.477	NC_004675.1 Tomato curly stunt virus, complete genome
+KG1	NC_010840.1	73.443	NC_010840.1 Tomato leaf curl Palampur virus DNA A, complete sequence
+KG1	NC_038472.1	73.273	NC_038472.1 Tomato leaf curl Rajasthan virus - [India:Rajasthan:2005] segment A, complete sequence
+KG1	NC_012118.1	73.188	NC_012118.1 Pedilanthus leaf curl virus-Pedilanthus [Pakistan:Multan:2004], complete genome
+KG1	NC_010313.1	73.148	NC_010313.1 Tomato leaf curl Ghana virus segment A, complete genome
+KG1	NC_027215.1	73.022	NC_027215.1 Tomato yellow leaf curl Mali virus complete genome, isolate Tom-141
+KG1	NC_010440.1	72.993	NC_010440.1 Tomato leaf curl Mindanao virus DNA-A, complete genome
+KG1	NC_011583.1	72.983	NC_011583.1 East African cassava mosaic Kenya virus DNA A, complete genome
+KG1	NC_055128.1	72.678	NC_055128.1 African cassava mosaic Burkina Faso virus DNA-A complete genome, isolate BF:Oua:BF127:08
+KG1	NC_038455.1	72.63	NC_038455.1 Sauropus leaf curl virus isolate AFSP5e segment A, complete sequence
+KG1	NC_009030.1	72.545	NC_009030.1 Tomato leaf curl Arusha virus DNA-A, complete sequence
+KG1	NC_012137.1	72.407	NC_012137.1 Cotton leaf curl Burewala virus - [India:Vehari:2004], complete genome
+KG1	NC_005812.1	72.395	NC_005812.1 Tomato yellow leaf curl Kanchanaburi virus DNA A, complete sequence
+KG1	NC_013467.1	72.356	NC_013467.1 Sweet potato leaf curl Lanzarote virus, complete genome
+KG1	NC_012206.1	72.233	NC_012206.1 Tomato leaf curl Nigeria virus-[Nigeria:2006], complete genome
+KG1	NC_011052.2	72.163	NC_011052.2 Sweet potato leaf curl Spain virus, complete genome
+KG1	NC_001932.1	72.157	NC_001932.1 Indian cassava mosaic virus DNA A, complete sequence
+KG1	NC_009546.1	72.072	NC_009546.1 Mimosa yellow leaf curl virus DNA-A, complete sequence
+KG1	NC_033779.1	71.892	NC_033779.1 Tomato leaf curl Burkina Faso virus isolate Burkina Faso:Loumbila:Tomate51B1:2013, complete genome
+KG1	NC_038466.1	71.881	NC_038466.1 Sweet potato mosaic virus - [Brazil:Brasilia1:2007] isolate BR:BSB1, complete genome
+KG1	NC_005348.1	71.836	NC_005348.1 Tomato leaf curl Mali virus, complete genome
+KG1	NC_015317.1	71.786	NC_015317.1 Sweet potato leaf curl South Carolina virus, complete genome
+KG1	NC_004655.1	71.747	NC_004655.1 East African cassava mosaic Zanzibar virus DNA-A, complete genome
+KG1	NC_075410.1	71.712	NC_075410.1 Tomato leaf curl Arusha virus segment DNA-A, complete sequence
+KG1	NC_033334.1	71.658	NC_033334.1 Sweet potato mosaic virus isolate KT10BII, complete genome
+KG1	NC_002817.1	71.607	NC_002817.1 Tobacco leaf curl Zimbabwe virus, complete genome
+KG1	NC_004071.1	71.583	NC_004071.1 Hollyhock leaf crumple virus, complete genome
+KG1	NC_003803.1	71.509	NC_003803.1 South African cassava mosaic virus DNA A, complete sequence
+KG1	NC_006876.1	71.248	NC_006876.1 Tomato leaf curl Mayotte virus, complete genome
+KG1	NC_005032.1	71.196	NC_005032.1 Tomato leaf curl Philippines virus, complete genome
+KG1	NC_003199.1	71.143	NC_003199.1 Cotton leaf curl Multan virus segment A, complete sequence
+KG1	NC_014968.1	71.062	NC_014968.1 Sweet potato leaf curl Uganda virus-[Uganda:Kampala:2008], complete genome
+KG1	NC_038901.1	71.02	NC_038901.1 Tomato leaf curl Toliara virus cp, v2, rep, c2, c3 and c4 genes, isolated in Miandrivazo, Madagasc
+KG1	NC_025681.1	70.996	NC_025681.1 Sweet potato leaf curl Sao Paulo virus isolate SPLCSPV-[BR:AlvM:09], complete genome
+KG1	NC_008377.1	70.98	NC_008377.1 Okra yellow crinkle virus segment A, complete sequence
+KG1	NC_076485.1	70.937	NC_076485.1 Tomato leaf curl Kunene virus isolate Namibia-2019, complete genome
+KG1	NC_031760.1	70.727	NC_031760.1 Cotton leaf curl virus isolate Faz-14, complete genome
+KG1	NC_014745.1	70.727	NC_014745.1 Okra leaf curl Cameroon virus, complete genome
+KG1	NC_002510.1	70.727	NC_002510.1 Cotton leaf curl Gezira virus, complete genome
+KG1	NC_011346.1	70.534	NC_011346.1 Clerodendrum golden mosaic China virus DNA A, complete genome
+KG1	NC_010713.1	70.534	NC_010713.1 Clerodendrum golden mosaic virus DNA-A, complete sequence
+KG1	NC_038444.1	70.524	NC_038444.1 Cotton leaf curl Gezira virus-[Cotton] A component, complete genome
+KG1	NC_038972.1	70.513	NC_038972.1 VEM begomovirus 7 isolate Sp5-4, complete sequence
+KG1	NC_038962.1	70.128	NC_038962.1 Jatropha leaf curl Gujarat virus, complete genome
+KG5	NC_004569.1	98.577	NC_004569.1 Tomato yellow leaf curl Malaga virus, complete genome
+KG5	NC_008299.1	84.375	NC_008299.1 Pedilanthus leaf curl virus isolate Rahim Yar Khan 1 segment A, complete sequence
+KG5	NC_009354.1	83.029	NC_009354.1 Sida yellow vein Madurai virus, complete genome
+KG5	NC_013019.1	82.944	NC_013019.1 Sunn hemp leaf distortion virus DNA-A, complete genome
+KG5	NC_011135.1	82.765	NC_011135.1 Tomato leaf curl Kerala virus, complete genome
+KG5	NC_012118.1	82.342	NC_012118.1 Pedilanthus leaf curl virus-Pedilanthus [Pakistan:Multan:2004], complete genome
+KG5	NC_008329.1	82.342	NC_008329.1 Tomato leaf curl Guangxi virus, complete genome
+KG5	NC_023034.1	81.802	NC_023034.1 Tomato leaf curl Gandhinagar virus isolate pToGNAX15 segment DNA-A, complete sequence
+KG5	NC_007638.1	81.802	NC_007638.1 Sida leaf curl virus, complete genome
+KG5	NC_022229.1	81.703	NC_022229.1 Tomato yellow leaf curl Saudi virus isolate Hail1, complete genome
+KG5	NC_010238.1	81.67	NC_010238.1 Radish leaf curl virus segment A, complete sequence
+KG5	NC_021341.1	81.502	NC_021341.1 Tomato yellow leaf curl Yunnan virus isolate YN2013 clone 10 segment DNA-A, complete sequence
+KG5	NC_003896.1	80.952	NC_003896.1 Tomato leaf curl virus, complete genome
+KG5	NC_005855.1	80.797	NC_005855.1 Tomato leaf curl Sudan virus - [Gezira], complete genome
+KG5	NC_026761.1	80.699	NC_026761.1 Tomato enation leaf curl virus isolate TC14 segment DNA-A, complete sequence
+KG5	NC_006874.1	80.357	NC_006874.1 Tomato leaf curl Madagascar virus-Menabe [Madagascar:Morondova:2001], complete genome
+KG5	NC_055476.1	80.037	NC_055476.1 Malvastrum yellow vein Lahore virus isolate J47, complete genome
+KG5	NC_076268.1	80.0	NC_076268.1 Papaya yellow leaf curl virus isolate PSB-51 segment DNA-A, complete sequence
+KG5	NC_010440.1	80.0	NC_010440.1 Tomato leaf curl Mindanao virus DNA-A, complete genome
+KG5	NC_012492.1	79.963	NC_012492.1 Tomato leaf curl Patna virus DNA-A, complete genome
+KG5	NC_004071.1	79.928	NC_004071.1 Hollyhock leaf crumple virus, complete genome
+KG5	NC_011096.1	79.455	NC_011096.1 Tomato leaf curl Kumasi virus segment A, complete sequence
+KG5	NC_004648.1	79.45	NC_004648.1 Tomato leaf curl Malaysia virus, complete genome
+KG5	NC_074893.1	79.228	NC_074893.1 Tomato leaf curl Hainan virus isolate FQ12, complete genome
+KG5	NC_038913.1	79.19	NC_038913.1 Ageratum yellow vein Hualian virus-[Taiwan:Hualian4:2000] segment DNA A, complete sequence
+KG5	NC_038899.1	79.181	NC_038899.1 Tomato leaf curl Namakely virus, isolate Madagascar:Namakely:2001
+KG5	NC_014745.1	79.099	NC_014745.1 Okra leaf curl Cameroon virus, complete genome
+KG5	NC_010313.1	79.091	NC_010313.1 Tomato leaf curl Ghana virus segment A, complete genome
+KG5	NC_076047.1	78.918	NC_076047.1 Passion fruit leaf curl virus isolate PF1 segment DNA-A pre-coat protein (AV2), coat protein (AV1)
+KG5	NC_038454.1	78.899	NC_038454.1 Premna leaf curl virus isolate VN7 segment DNA-A, complete sequence
+KG5	NC_055132.1	78.793	NC_055132.1 Blechum yellow vein virus isolate W1, complete genome
+KG5	NC_014647.1	78.793	NC_014647.1 Malvastrum yellow vein Changa Manga virus, complete genome
+KG5	NC_009547.1	78.771	NC_009547.1 Sida yellow vein Vietnam virus DNA-A, complete sequence
+KG5	NC_012206.1	78.755	NC_012206.1 Tomato leaf curl Nigeria virus-[Nigeria:2006], complete genome
+KG5	NC_033779.1	78.61	NC_033779.1 Tomato leaf curl Burkina Faso virus isolate Burkina Faso:Loumbila:Tomate51B1:2013, complete genome
+KG5	NC_002510.1	78.559	NC_002510.1 Cotton leaf curl Gezira virus, complete genome
+KG5	NC_031760.1	78.532	NC_031760.1 Cotton leaf curl virus isolate Faz-14, complete genome
+KG5	NC_001932.1	78.458	NC_001932.1 Indian cassava mosaic virus DNA A, complete sequence
+KG5	NC_005032.1	78.417	NC_005032.1 Tomato leaf curl Philippines virus, complete genome
+KG5	NC_004675.1	78.354	NC_004675.1 Tomato curly stunt virus, complete genome
+KG5	NC_031466.1	78.324	NC_031466.1 Lisianthus enation leaf curl virus DNA, complete genome, isolate: BG-1
+KG5	NC_038444.1	78.198	NC_038444.1 Cotton leaf curl Gezira virus-[Cotton] A component, complete genome
+KG5	NC_002817.1	78.075	NC_002817.1 Tobacco leaf curl Zimbabwe virus, complete genome
+KG5	NC_003199.1	78.022	NC_003199.1 Cotton leaf curl Multan virus segment A, complete sequence
+KG5	NC_005031.1	78.004	NC_005031.1 Tomato leaf curl Java virus, complete genome
+KG5	NC_013639.1	77.941	NC_013639.1 Tomato leaf curl Cameroon virus - [Cameroon:Buea:Okra:2008], complete genome
+KG5	NC_027215.1	77.915	NC_027215.1 Tomato yellow leaf curl Mali virus complete genome, isolate Tom-141
+KG5	NC_055494.1	77.901	NC_055494.1 Sweet potato leaf curl Hubei virus isolate Hubei22-2017, complete genome
+KG5	NC_012041.1	77.737	NC_012041.1 Bhendi yellow vein Bhubhaneswar virus DNA-A, complete genome
+KG5	NC_004005.1	77.5	NC_004005.1 Tomato yellow leaf curl virus, complete genome
+KG5	NC_009030.1	77.379	NC_009030.1 Tomato leaf curl Arusha virus DNA-A, complete sequence
+KG5	NC_025680.1	77.231	NC_025680.1 Tomato yellow leaf curl Axarquia virus isolate Homra, complete genome
+KG5	NC_006876.1	77.158	NC_006876.1 Tomato leaf curl Mayotte virus, complete genome
+KG5	NC_011024.1	77.091	NC_011024.1 TYLCAxV-Sic1-[IT:Sic2/2:04], complete genome
+KG5	NC_028114.1	76.895	NC_028114.1 Tomato leaf curl Comoros virus complete genome, isolate Mayote:Dembeni:2003
+KG5	NC_012137.1	76.895	NC_012137.1 Cotton leaf curl Burewala virus - [India:Vehari:2004], complete genome
+KG5	NC_004654.1	76.727	NC_004654.1 Tobacco leaf curl Japan virus, complete genome
+KG5	NC_010840.1	76.417	NC_010840.1 Tomato leaf curl Palampur virus DNA A, complete sequence
+KG5	NC_011309.2	76.354	NC_011309.2 Jatropha yellow mosaic virus segment DNA-A, complete sequence
+KG5	NC_055128.1	76.208	NC_055128.1 African cassava mosaic Burkina Faso virus DNA-A complete genome, isolate BF:Oua:BF127:08
+KG5	NC_043120.1	75.912	NC_043120.1 Eupatorium yellow vein virus-[Suya] DNA, complete genome, isolate: Suya-2003
+KG5	NC_038962.1	75.912	NC_038962.1 Jatropha leaf curl Gujarat virus, complete genome
+KG5	NC_076485.1	75.843	NC_076485.1 Tomato leaf curl Kunene virus isolate Namibia-2019, complete genome
+KG5	NC_030699.1	75.769	NC_030699.1 Ramie mosaic Yunnan virus isolate 4819-5 segment DNA-A, complete sequence
+KG5	NC_014645.1	75.725	NC_014645.1 Ageratum leaf curl Cameroon virus, complete genome
+KG5	NC_008316.1	75.605	NC_008316.1 Malvastrum leaf curl Guangdong virus, complete genome
+KG5	NC_038879.1	75.045	NC_038879.1 Eupatorium yellow vein virus-[SOJ3] complete genome, isolate Fukuoka-SOJ3
+KG5	NC_003609.1	74.955	NC_003609.1 Honeysuckle yellow vein mosaic virus, complete genome
+KG5	NC_009546.1	74.863	NC_009546.1 Mimosa yellow leaf curl virus DNA-A, complete sequence
+KG5	NC_005812.1	74.589	NC_005812.1 Tomato yellow leaf curl Kanchanaburi virus DNA A, complete sequence
+KG5	NC_043121.1	74.27	NC_043121.1 Eupatorium yellow vein virus-[Japan: Kagawa: Tomato: 1997] DNA, complete genome
+KG5	NC_005347.1	74.24	NC_005347.1 Pepper yellow vein Mali virus, complete genome
+KG5	NC_004647.1	74.0	NC_004647.1 Tomato leaf curl Sri Lanka virus, complete genome
+KG5	NC_028124.1	73.874	NC_028124.1 Vinca leaf curl virus isolate RK, complete sequence
+KG5	NC_029994.1	73.684	NC_029994.1 Tobacco leaf curl virus isolate KH6, complete genome
+KG5	NC_004614.1	73.684	NC_004614.1 Tomato leaf curl Bangladesh virus, complete genome
+KG5	NC_038992.1	73.674	NC_038992.1 Sida golden yellow spot virus isolate BR:Sab889:10, complete sequence
+KG5	NC_003803.1	73.645	NC_003803.1 South African cassava mosaic virus DNA A, complete sequence
+KG5	NC_038472.1	73.636	NC_038472.1 Tomato leaf curl Rajasthan virus - [India:Rajasthan:2005] segment A, complete sequence
+KG5	NC_019034.1	73.599	NC_019034.1 Jatropha mosaic Nigerian virus isolate 2 segment DNA-A, complete sequence
+KG5	NC_038901.1	73.44	NC_038901.1 Tomato leaf curl Toliara virus cp, v2, rep, c2, c3 and c4 genes, isolated in Miandrivazo, Madagasc
+KG5	NC_004618.1	73.42	NC_004618.1 Chayote yellow mosaic virus, complete genome
+KG5	NC_010947.1	73.297	NC_010947.1 Allamanda leaf curl virus DNA-A, complete genome
+KG5	NC_008517.1	73.285	NC_008517.1 Tomato leaf curl Pune virus, complete genome
+KG5	NC_038455.1	73.118	NC_038455.1 Sauropus leaf curl virus isolate AFSP5e segment A, complete sequence
+KG5	NC_008377.1	73.063	NC_008377.1 Okra yellow crinkle virus segment A, complete sequence
+KG5	NC_038972.1	73.056	NC_038972.1 VEM begomovirus 7 isolate Sp5-4, complete sequence
+KG5	NC_003828.1	72.939	NC_003828.1 Tomato yellow leaf curl Sardinia virus, complete genome
+KG5	NC_011583.1	72.913	NC_011583.1 East African cassava mosaic Kenya virus DNA A, complete genome
+KG5	NC_007723.1	72.875	NC_007723.1 Tomato leaf curl Joydebpur virus DNA-A, complete genome
+KG5	NC_004641.1	72.875	NC_004641.1 Tobacco leaf curl Kochi virus, complete genome
+KG5	NC_017004.1	72.872	NC_017004.1 Cassava mosaic Madagascar virus DNA A, complete genome
+KG5	NC_038876.1	72.727	NC_038876.1 Clerodendrum golden mosaic Jiangsu virus complete DNA-A genome, isolate YX2
+KG5	NC_003861.1	72.659	NC_003861.1 Sri Lankan cassava mosaic virus-[Colombo] DNA-A, complete genome, isolate SLCMV-Col
+KG5	NC_038888.1	72.628	NC_038888.1 Tobacco leaf curl Comoros virus cp, v2, rep, c2, c3 and c4 genes, isolated in Simboussa, Comoros
+KG5	NC_004655.1	72.628	NC_004655.1 East African cassava mosaic Zanzibar virus DNA-A, complete genome
+KG5	NC_010713.1	72.593	NC_010713.1 Clerodendrum golden mosaic virus DNA-A, complete sequence
+KG5	NC_038897.1	72.495	NC_038897.1 Tomato leaf curl Moheli virus cp, v2, c2 c3 and c4 genes, isolated in Fomboni, Comoros
+KG5	NC_010812.1	72.325	NC_010812.1 Ageratum yellow vein Hualian virus-[Taiwan:Hsinchu:tom:2003] DNA A, complete sequence
+KG5	NC_005842.1	72.283	NC_005842.1 Tomato leaf curl Iran virus, complete genome
+KG5	NC_038466.1	72.059	NC_038466.1 Sweet potato mosaic virus - [Brazil:Brasilia1:2007] isolate BR:BSB1, complete genome
+KG5	NC_011346.1	71.898	NC_011346.1 Clerodendrum golden mosaic China virus DNA A, complete genome
+KG5	NC_008793.1	71.841	NC_008793.1 Honeysuckle yellow vein mosaic virus-[Kagoshima], complete genome
+KG5	NC_022586.1	71.813	NC_022586.1 Sweet potato leaf curl Sichuan virus 2 isolate China:Sichuan14:2012, complete genome
+KG5	NC_005348.1	71.813	NC_005348.1 Tomato leaf curl Mali virus, complete genome
+KG5	NC_008267.1	71.795	NC_008267.1 Tomato yellow leaf curl Indonesia virus-[Lembang], complete genome
+KG5	NC_015317.1	71.781	NC_015317.1 Sweet potato leaf curl South Carolina virus, complete genome
+KG5	NC_013467.1	71.691	NC_013467.1 Sweet potato leaf curl Lanzarote virus, complete genome
+KG5	NC_004628.1	71.56	NC_004628.1 Chilli leaf curl virus, complete genome
+KG5	NC_003556.1	71.35	NC_003556.1 Eupatorium yellow vein virus, complete genome
+KG5	NC_055134.1	71.22	NC_055134.1 Tomato leaf curl Karnataka virus 3 isolate TC235 segment DNA-A, complete sequence
+KG5	NC_016965.1	71.171	NC_016965.1 Tomato leaf curl Ranchi virus DNA-A, complete genome
+KG5	NC_011052.2	71.15	NC_011052.2 Sweet potato leaf curl Spain virus, complete genome
+KG5	NC_004558.1	71.038	NC_004558.1 Tomato leaf curl Gujarat virus - [Varanasi] segment A, complete sequence
+KG5	NC_004090.1	70.863	NC_004090.1 Ageratum yellow vein China virus-[Hn2] complete genome, isolate Hn2
+KG5	NC_014968.1	70.78	NC_014968.1 Sweet potato leaf curl Uganda virus-[Uganda:Kampala:2008], complete genome
+KG5	NC_005807.1	70.758	NC_005807.1 Honeysuckle yellow vein virus-[UK1], complete genome
+KG5	NC_075410.1	70.631	NC_075410.1 Tomato leaf curl Arusha virus segment DNA-A, complete sequence
+KG5	NC_038464.1	70.557	NC_038464.1 Sweet potato leaf curl China virus segment A, complete sequence
+KG5	NC_025681.1	70.547	NC_025681.1 Sweet potato leaf curl Sao Paulo virus isolate SPLCSPV-[BR:AlvM:09], complete genome
+KG5	NC_055124.1	70.524	NC_055124.1 Honeysuckle yellow vein mosaic virus-[Japan:Miyazaki:2001] DNA, complete genome
+KG5	NC_008236.1	70.45	NC_008236.1 Siegesbeckia yellow vein virus-[GD13], complete genome
+KG5	NC_055133.1	70.41	NC_055133.1 Tomato leaf curl Karnataka virus 2 isolate TC289 segment DNA-A, complete sequence
+KG5	NC_037068.1	70.404	NC_037068.1 Polygala garcinii associated virus isolate 1-1, complete genome
+KG5	NC_028985.1	70.364	NC_028985.1 Okra leaf curl Oman virus, complete genome, isolate OK-2
+KG5	NC_004650.1	70.312	NC_004650.1 Sweet potato leaf curl virus DNA A, complete sequence
+KG5	NC_033334.1	70.194	NC_033334.1 Sweet potato mosaic virus isolate KT10BII, complete genome
+KG5	NC_043418.1	70.073	NC_043418.1 Eupatorium yellow vein virus-[MNS2] complete genome, isolate Fukuoka-MNS2
+KG5	NC_009553.1	70.055	NC_009553.1 Tobacco leaf curl Thailand virus, complete genome
+KG5	NC_055592.1	70.018	NC_055592.1 Ocimum yellow vein virus isolate Uganda-UG14-2015 segment DNA-A, complete sequence
+KG5	NC_055593.1	70.018	NC_055593.1 Ocimum mosaic virus isolate Uganda-UG24-2015 segment DNA-A, complete sequence

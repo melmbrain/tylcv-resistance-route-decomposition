@@ -1,0 +1,15 @@
+metric	value
+stage1_broad_screen_top_model	extra_trees_shallow
+stage1_broad_screen_top_mean_rank	1.3333333333333333
+stage1_selected_main_model	logreg_l2_c1
+stage1_selected_support_model	extra_trees_shallow
+stage1_mlp_small_seed_roc_auc_std	0.336236500578309
+stage1_mlp_small_seed_bal_acc_std	0.2542972901438635
+stage2_selected_main_model	xgboost
+stage2_message	near-ceiling across many model families
+stage3_selected_main_model	logreg_l2_c1
+stage3_selected_support_model	extra_trees_shallow
+stage1_top_feature_families	REP/C1 coding, C4 coding, V2 axis
+stage3_top_feature_families	IR k-mer, C3 coding, IR window, V1 promoter window
+internal_unresolved_rate	4/194 = 0.0206
+external_clean_core_unresolved_rate	8/24 = 0.3333

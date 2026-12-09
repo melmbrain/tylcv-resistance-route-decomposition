@@ -1,0 +1,19 @@
+{
+  "outer_folds": 5,
+  "candidate_subset_count_per_outer_fold": 495,
+  "base_panel_feature_count": 12,
+  "posthoc_fixed_4": [
+    "mut_win_v1_promoter_C28G",
+    "win_ir_full_identity_minus_genome",
+    "mut_C2_A126S",
+    "mut_V2_T58S"
+  ],
+  "nested_selected_4_roc_auc_mean": 0.9833333333333334,
+  "nested_selected_4_balanced_accuracy_mean": 0.9180701754385965,
+  "posthoc_fixed_4_roc_auc_mean": 0.99,
+  "posthoc_fixed_4_balanced_accuracy_mean": 0.9733333333333334,
+  "base_panel_12_roc_auc_mean": 0.9722222222222221,
+  "base_panel_12_balanced_accuracy_mean": 0.9533333333333334,
+  "unique_nested_subsets_selected": 5,
+  "posthoc_fixed_4_selected_in_outer_folds": 0
+}

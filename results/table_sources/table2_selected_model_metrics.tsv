@@ -1,0 +1,7 @@
+Task layer	Selected system	AUC (mean)	F1 (mean)	Balanced accuracy	95% CI note	Why retained
+Stage 1 general escape	logreg_l2_c1	0.789	0.661	0.519	ROC AUC [0.747, 0.828]; F1 [0.621, 0.700]	main interpretable reference model
+Stage 1 non-linear support	extra_trees_shallow	0.842	0.666	0.521	bootstrap CI available in validation battery	best broad-screen mean-rank in stage 1
+Stage 2 escape subtype	xgboost (kg3_route)	1.0	1.0	1.0	5-fold grouped mean; native contribution exported	near-ceiling subtype separation with IR-heavy contribution
+Stage 3 KG3 route recovery	logreg_l2_c1	0.998	0.981	0.99	ROC AUC [0.990, 1.000]; F1 [0.933, 1.000]	claim-ready KG3 route model
+Direct Korean-only 3-class benchmark	xgboost_multiclass	0.999	0.985	0.981	5-fold grouped mean	best flat benchmark for sanity check only
+Hierarchical 3-class comparator	hierarchical route caller	0.986	0.971	0.98	5-fold grouped mean	keeps route interpretation and unresolved state

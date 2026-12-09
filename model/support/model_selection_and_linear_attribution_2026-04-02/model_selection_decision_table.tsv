@@ -1,0 +1,4 @@
+task_name	task_description	screened_models	broad_screen_top_model	broad_screen_top_mean_rank	selected_main_model	selected_support_model	why_selected
+stage1_group_pair_compact	global wild-vs-escape screening task	21	extra_trees_shallow	1.3333333333333333	logreg_l2_c1	extra_trees_shallow	extra_trees_shallow ranked best in the broad screen, but logreg_l2_c1 stayed the main interpretable claim model and mlp_small was rejected because seed stability was poor despite some thresholded gains
+stage2_escape_subtype_kg3_route	escape-only KG3 subtype task	21	adaboost	1.0	xgboost	not needed for family discrimination	many model families reached ceiling-level performance, so this task did not separate model families strongly
+stage3_kg3_vs_wild_route	dedicated KG3-vs-wild route task	21	top tier tie	1.0	logreg_l2_c1	extra_trees_shallow	the top tier was effectively tied, so the simpler and more interpretable logistic model was retained as the main route model

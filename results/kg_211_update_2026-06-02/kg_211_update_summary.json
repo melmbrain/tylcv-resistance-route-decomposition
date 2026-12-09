@@ -1,0 +1,26 @@
+{
+  "n_update_rows": 211,
+  "n_unique_accessions": 211,
+  "strain_counts": {
+    "KG5": 62,
+    "KG3": 33,
+    "REC": 22,
+    "KG4": 44,
+    "KG1": 32,
+    "KG2": 18
+  },
+  "predicted_label_counts": {
+    "Mild": 80,
+    "Severe": 131
+  },
+  "match_state_counts": {
+    "not_exactly_in_current_panel": 18,
+    "exact_sequence_match_current_panel": 193
+  },
+  "n_group_changes_vs_current_exact_matches": 49,
+  "n_KG5_to_kg5_publication_merge_exact_matches": 13,
+  "n_harmonized_group_changes_vs_current": 49,
+  "n_not_exactly_in_current_panel": 18,
+  "combined_fasta": "results\\kg_211_update_2026-06-02\\kg_211_update_accessions.fasta",
+  "not_exact_fasta": "results\\kg_211_update_2026-06-02\\kg_211_update_not_exact_current_panel.fasta"
+}

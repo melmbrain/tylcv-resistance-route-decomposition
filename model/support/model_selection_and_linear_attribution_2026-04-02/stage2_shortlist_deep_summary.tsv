@@ -1,0 +1,6 @@
+task_name	scheme	model	n_folds	roc_auc_mean	roc_auc_std	average_precision_mean	balanced_accuracy_mean	accuracy_mean	f1_mean	threshold_mean	n_features
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	adaboost	5	1.0	0.0	1.0	1.0	1.0	1.0	0.15	253.0
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	gradient_boosting	5	1.0	0.0	1.0	1.0	1.0	1.0	0.05	253.0
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	hist_gb	5	1.0	0.0	1.0	1.0	1.0	1.0	0.05	253.0
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	extra_trees	5	1.0	0.0	1.0	0.995	0.9923076923076924	0.9846153846153848	0.27	253.0
+stage2_escape_subtype_kg3_route	escape_cluster_5fold	extra_trees_shallow	5	1.0	0.0	1.0	0.995	0.9923076923076924	0.9846153846153848	0.3199999999999999	253.0

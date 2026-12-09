@@ -1,0 +1,19 @@
+accession	Isolate	year	strain_publication	predicted_label	fetched_length	route_call	route_call_publication	route_reliability_state	audit_support_state	audit_route_tilt	route_space_nn1_group	route_space_nn1_group_publication	route_space_nn1_record_id	route_space_topk_majority_route	route_space_topk_majority_route_publication	route_space_topk_majority_fraction	route_note
+GU126513.1	Hwas	2010	KG1	Severe	2775	wild_like	wild-like	not_escape	wild_supported	wild_like	KG2	KG2	JX961669.1	wild_like	wild-like	1.0	wild-type-like control behavior
+OR644893.1	IPET24	2022	KG3	Severe	2804	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_low_support	KG3_like	KG3	KG3	KG3_IP24	KG3_like	KG3-like	0.8571428571428571	official KG3 but route projects toward KG4/5/REC; treat as edge/discordant
+PP179290.1	TK1-1	2023	REC	Severe	2774	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	REC	REC	rec_IP61	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524637.1	Sacheon1	2025	KG3	Severe	2774	KG3_like	KG3-like	in_framework_confident	kg3_supported	KG3_like	KG3	KG3	KG3_IP27	KG3_like	KG3-like	0.8571428571428571	supported
+PV524639.1	Hadong1	2025	KG3	Severe	2774	KG3_like	KG3-like	in_framework_confident	kg3_low_support	unresolved	KG3	KG3	KG3_TK49	wild_like	wild-like	0.7142857142857143	KG3-like call with low audit support
+PV524641.1	Jinju2	2025	KG3	Severe	2781	KG3_like	KG3-like	in_framework_confident	kg3_low_support	unresolved	KG3	KG3	KG3_D30	KG3_like	KG3-like	0.8571428571428571	KG3-like call with low audit support
+PV524644.1	Damyang3	2025	KG3	Severe	2781	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG6	KG6	KG6_ON982213.1	KG46_REC_like	KG4/5/REC-like	1.0	official KG3 but route projects toward KG4/5/REC; treat as edge/discordant
+PV524646.1	Damyang1	2025	KG3	Severe	2774	KG3_like	KG3-like	in_framework_confident	kg3_low_support	unresolved	KG3	KG3	KG3_D34	KG3_like	KG3-like	0.5714285714285714	KG3-like call with low audit support
+PV524648.1	Jangseong1	2025	KG3	Severe	2774	KG3_like	KG3-like	in_framework_confident	kg3_low_support	unresolved	KG3	KG3	KG3_D24	KG3_like	KG3-like	1.0	KG3-like call with low audit support
+PV524649.1	Gimje1	2025	KG3	Severe	2773	KG3_like	KG3-like	in_framework_confident	kg3_low_support	unresolved	KG1	KG1	HM856913.1	wild_like	wild-like	1.0	KG3-like call with low audit support
+PV524645.1	Damyang1(R)	2025	KG4	Severe	2773	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG4	KG4	KG4_D23	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PX375450.1	Buyeo	2025	KG5	Mild	2791	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG6	KG6	KG6_PP179279.1	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524638.1	Sacheon1(R)	2025	REC	Severe	2773	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG4	KG4	KG4_D29	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524640.1	Hadong1(R)	2025	REC	Severe	2773	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG4	KG4	KG4_D19	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524642.1	Busan1-1(R)	2025	REC	Severe	2773	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG4	KG4	KG4_TK18	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524643.1	Busan1-2(R)	2025	REC	Severe	2771	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	REC	REC	rec_IP60	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524647.1	Jangseong1(R)	2025	REC	Severe	2774	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	KG4	KG4	KG4_TK39	KG46_REC_like	KG4/5/REC-like	1.0	supported
+PV524650.1	Gimje1(R)	2025	REC	Severe	2773	KG46_REC_like	KG4/5/REC-like	in_framework_confident	kg46_supported	KG46_REC_like	REC	REC	rec_IP63	KG46_REC_like	KG4/5/REC-like	1.0	supported

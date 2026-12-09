@@ -1,0 +1,33 @@
+group	n	korean	japanese	other	n_countries	top_countries	carries_strain_name	mean_identity	min_identity
+G1	900	70	15	815	33	China 430; United States 170; South Korea 70; Australia 46	TYLCV-IL	97.68	90.11
+G2	75	41	8	26	11	South Korea 41; Japan 8; Jordan 4; Iraq 3	TYLCV-Mild	97.81	92.67
+G3	63	60	3	0	2	South Korea 60; Japan 3	TYLCV-Mild	96.72	92.68
+G4	39	0	0	39	3	Oman 27; Iran 10; Pakistan 1	none	95.53	91.62
+G5	29	0	0	29	3	Kuwait 24; Saudi Arabia 3; Iraq 2	none	96.04	91.9
+G6	11	0	0	11	1	Oman 10	none	96.98	93.6
+G7	9	0	0	9	3	Iran 6; Oman 2; Saudi Arabia 1	none	95.27	92.23
+G8	9	0	0	9	1	China 9	none	98.32	95.06
+G9	7	0	0	7	1	Pakistan 7	none	99.02	98.36
+G10	6	0	0	6	1	China 6	none	99.55	99.28
+G11	5	0	0	5	1	China 5	none	99.3	98.88
+G12	5	0	0	5	1	Kuwait 5	none	96.64	94.22
+G13	4	0	0	4	2	Saudi Arabia 3; Iran 1	none	96.27	94.66
+G14	4	0	0	4	2	Iran 3; Pakistan 1	none	97.26	94.96
+G15	4	0	0	4	1	China 4	none	98.75	97.73
+G16	4	0	0	4	1	Saudi Arabia 4	none	99.02	98.01
+G17	3	0	0	3	1	Iran 3	none	99.25	98.91
+G18	3	0	0	3	1	Saudi Arabia 3	none	99.47	99.35
+G19	3	0	0	3	1	Pakistan 3	none	96.73	95.29
+G20	3	0	0	3	1	Saudi Arabia 3	none	97.8	96.74
+G21	2	0	0	2	1	Iran 1	none	97.71	97.71
+G22	1	0	0	1	0		none	100.0	100.0
+G23	1	0	0	1	0		none	100.0	100.0
+G24	1	0	0	1	0		none	100.0	100.0
+G25	1	0	0	1	0		none	100.0	100.0
+G26	1	0	0	1	0		none	100.0	100.0
+G27	1	0	0	1	1	Saudi Arabia 1	none	100.0	100.0
+G28	1	0	0	1	1	Saudi Arabia 1	none	100.0	100.0
+G29	1	0	0	1	1	China 1	none	100.0	100.0
+G30	1	0	0	1	1	China 1	none	100.0	100.0
+G31	1	0	0	1	1	Philippines 1	none	100.0	100.0
+G32	1	0	0	1	1	Philippines 1	none	100.0	100.0

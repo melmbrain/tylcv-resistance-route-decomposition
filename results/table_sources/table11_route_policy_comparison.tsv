@@ -1,0 +1,4 @@
+Policy	Coverage	Unresolved fraction	Retained balanced accuracy	Retained macro F1	Interpretation role
+sensitivity_margin020_escape070	0.9794	0.0206	0.9929	0.9896	sensitivity-only overlay
+abstain_only_margin020_escape070	0.9691	0.0309	0.9929	0.9896	strict non-relabeling overlay
+locked_default	0.9897	0.0103	0.9796	0.9713	headline route-calling policy

@@ -1,0 +1,57 @@
+group	family	mean_abs_contribution
+KG1	IR window	4.600998878479004
+KG1	IR k-mer	0.094263955950737
+KG1	C2 coding	0.0
+KG1	C3 coding	0.0
+KG1	Other	0.0
+KG1	REP promoter window	0.0
+KG1	V1 promoter window	0.0
+KG1	V1-C3 junction	0.0
+KG2	IR window	4.586345195770264
+KG2	IR k-mer	0.09430204331874847
+KG2	C2 coding	0.0
+KG2	C3 coding	0.0
+KG2	Other	0.0
+KG2	REP promoter window	0.0
+KG2	V1 promoter window	0.0
+KG2	V1-C3 junction	0.0
+KG3	IR window	4.597370147705078
+KG3	IR k-mer	0.09429723769426346
+KG3	C2 coding	0.0
+KG3	C3 coding	0.0
+KG3	Other	0.0
+KG3	REP promoter window	0.0
+KG3	V1 promoter window	0.0
+KG3	V1-C3 junction	0.0
+KG4	IR window	4.636072158813477
+KG4	IR k-mer	0.0944153368473053
+KG4	C2 coding	0.0
+KG4	C3 coding	0.0
+KG4	Other	0.0
+KG4	REP promoter window	0.0
+KG4	V1 promoter window	0.0
+KG4	V1-C3 junction	0.0
+KG5	IR window	4.636072158813477
+KG5	IR k-mer	0.09445292502641678
+KG5	C2 coding	0.0
+KG5	C3 coding	0.0
+KG5	Other	0.0
+KG5	REP promoter window	0.0
+KG5	V1 promoter window	0.0
+KG5	V1-C3 junction	0.0
+KG6	IR window	4.636070251464844
+KG6	IR k-mer	0.09443090856075287
+KG6	C2 coding	0.0
+KG6	C3 coding	0.0
+KG6	Other	0.0
+KG6	REP promoter window	0.0
+KG6	V1 promoter window	0.0
+KG6	V1-C3 junction	0.0
+REC	IR window	4.636072158813477
+REC	IR k-mer	0.09442272782325745
+REC	C2 coding	0.0
+REC	C3 coding	0.0
+REC	Other	0.0
+REC	REP promoter window	0.0
+REC	V1 promoter window	0.0
+REC	V1-C3 junction	0.0

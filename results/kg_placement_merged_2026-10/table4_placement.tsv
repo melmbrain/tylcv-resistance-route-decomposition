@@ -1,0 +1,7 @@
+group	n	nearest_reference	nearest_desc	nearest_identity	mean_vs_IL	mean_vs_Mild	placement
+KG1	32	AB116631.1	AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari	0.9968	0.9771	0.9228	inside TYLCV-IL
+KG2	17	AB439841.1	AB439841.1 Tomato yellow leaf curl virus-[Tochigi] DNA, complete genom	0.996	0.9785	0.9234	inside TYLCV-IL
+KG3	26	AB116631.1	AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari	0.9957	0.9803	0.9258	inside TYLCV-IL
+KG4	43	AB116631.1	AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari	0.9445	0.9309	0.9149	neither reference class
+KG5	61	AF105975.1	AF105975.1 Tomato yellow leaf curl virus-Mild[Portugal], complete geno	0.9828	0.9224	0.9779	inside TYLCV-Mild
+REC	15	AB116631.1	AB116631.1 Tomato yellow leaf curl virus-Israel [Japan:Misumi:Stellari	0.932	0.9209	0.9176	neither reference class

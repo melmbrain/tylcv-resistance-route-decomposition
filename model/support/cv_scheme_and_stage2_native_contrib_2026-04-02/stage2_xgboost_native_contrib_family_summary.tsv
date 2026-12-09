@@ -1,0 +1,9 @@
+family	n_features	mean_abs_contribution	mean_abs_positive	mean_abs_negative
+IR window	47	4.620738	4.59737	4.6243587
+IR k-mer	64	0.09437151	0.09429724	0.09438305
+C3 coding	16	0.0	0.0	0.0
+C2 coding	17	0.0	0.0	0.0
+Other	3	0.0	0.0	0.0
+REP promoter window	47	0.0	0.0	0.0
+V1 promoter window	34	0.0	0.0	0.0
+V1-C3 junction	16	0.0	0.0	0.0

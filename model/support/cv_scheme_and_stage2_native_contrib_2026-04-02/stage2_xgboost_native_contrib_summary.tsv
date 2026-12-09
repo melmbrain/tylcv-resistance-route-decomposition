@@ -1,0 +1,245 @@
+feature	mean_contribution	mean_abs_contribution	mean_contribution_positive	mean_abs_contribution_positive	mean_contribution_negative	mean_abs_contribution_negative	family
+win_ir_full_ref_identity	-0.99178016	3.9664679	3.9542108	3.9542108	-1.757232	3.9683678	IR window
+win_ir_full_mutation_count	-0.15139663	0.6297147	0.61862624	0.61862624	-0.2705667	0.631432	IR window
+win_ir_full_identity_minus_genome	-0.004827857	0.024555458	0.024533102	0.024533102	-0.009371823	0.024558982	IR window
+win_ir_full_kmer_3_AGA	-0.005266317	0.024040354	0.022428457	0.024266046	-0.009552412	0.024005473	IR k-mer
+win_ir_full_kmer_3_AAT	-0.005170739	0.02368058	0.021803614	0.02362798	-0.009345339	0.023688743	IR k-mer
+win_ir_full_kmer_3_ATT	-0.008740045	0.02351859	0.021691574	0.02350134	-0.013449693	0.023521258	IR k-mer
+win_ir_full_kmer_3_GAG	-0.0059209024	0.023131983	0.019318743	0.022901874	-0.00982704	0.023167582	IR k-mer
+prot_C3_aa_length	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+win_ir_full_nt_length	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+prot_C2_mutation_count	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+prot_C2_ref_identity	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+prot_C3_mutation_count	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+win_ir_full_mutation_density	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+win_v1_promoter_nt_length	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_v1_promoter_ref_identity	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_v1_promoter_mutation_count	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_v1_promoter_indel_count	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_ir_full_indel_count	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+win_ir_full_gc_content	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+prot_C3_ref_identity	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+win_v1_promoter_identity_minus_genome	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_v1_promoter_mutation_density	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_v1_promoter_gc_content	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+win_rep_promoter_nt_length	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_rep_promoter_gc_content	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_rep_promoter_ref_identity	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_rep_promoter_mutation_count	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_rep_promoter_indel_count	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_v1_c3_junction_ref_identity	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_v1_c3_junction_mutation_count	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_v1_c3_junction_indel_count	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_v1_c3_junction_gc_content	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_v1_c3_junction_mutation_density	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_rep_promoter_mutation_density	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_rep_promoter_identity_minus_genome	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+win_v1_c3_junction_nt_length	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_ir_full_kmer_3_AAC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_AAA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_v1_c3_junction_identity_minus_genome	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+win_ir_full_kmer_3_ACA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ACC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ACG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ACT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_AAG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_AGC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_AGG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ATA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_AGT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ATC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_ATG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CAA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+prot_C2_aa_length	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+win_ir_full_kmer_3_CAC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CAG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CCA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CAT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CCG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CCT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CGA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CCC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CGG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CGT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CTA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CTC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CTG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CTT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GAA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_CGC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GAC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GAT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GCA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GCC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GCG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GCT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GGA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GGC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GGG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GGT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GTA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GTC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GTG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_GTT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TAA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TAC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TAG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TAT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TCA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TCC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TCG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TCT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TGA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TGC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TGG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TGT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TTA	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TTC	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TTG	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_full_kmer_3_TTT	0.0	0.0	0.0	0.0	0.0	0.0	IR k-mer
+win_ir_identity_gap	0.0	0.0	0.0	0.0	0.0	0.0	Other
+win_ir_promoter_asymmetry	0.0	0.0	0.0	0.0	0.0	0.0	Other
+win_ir_mutation_gap	0.0	0.0	0.0	0.0	0.0	0.0	Other
+mut_C2_A86E	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_N109I	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_D99N	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_S98P	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_G63S	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_L45I	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_N48I	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_A126S	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_N109H	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_C37G	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_F96L	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_S130T	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_L70M	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C2_N109L	0.0	0.0	0.0	0.0	0.0	0.0	C2 coding
+mut_C3_M60L	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_H81R	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_E89Q	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_A108S	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_S96N	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_I71T	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_Q76H	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_D115N	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_S47Y	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_D128E	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_V90I	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_R107K	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_C3_F133S	0.0	0.0	0.0	0.0	0.0	0.0	C3 coding
+mut_win_ir_full_A88C	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C54A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A100G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A140T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C28G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_G2623A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2659T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2677C	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2678A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2681A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2652T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2686del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2644C	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_G2636C	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2716T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2633G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_G2649T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_G2717A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2736del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2735del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2733del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2734del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2732del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2691G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2703A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2692T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2704T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2687G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2642A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2737del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2731del	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2647G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2650T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2658T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_A2627T	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2638A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_C2641G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2696A	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2675C	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_ir_full_T2625G	0.0	0.0	0.0	0.0	0.0	0.0	IR window
+mut_win_v1_promoter_A100G	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_A88C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C54A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_A140T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C28G	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_A45G	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T142A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G105C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G36A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G21T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T154C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T141G	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T35C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T154A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T52del	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_A153C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T87G	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_T141A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C46T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G129A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G21C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C29T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G47C	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C23A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C44T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_C110A	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_v1_promoter_G47T	0.0	0.0	0.0	0.0	0.0	0.0	V1 promoter window
+mut_win_rep_promoter_A2659T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_G2623A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2677C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2678A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2681A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2686del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2652T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2716T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2633G	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_G2636C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2644C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_G2649T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_G2717A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2735del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2736del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2732del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2733del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2734del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2692T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2691G	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2703A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2642A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2704T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2687G	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2737del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2731del	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2647G	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2650T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2638A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2641G	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_C2658T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_A2627T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_ins2627C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_ins2634A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_G2690A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2696A	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2675C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_ins2662C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_ins2662T	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_rep_promoter_T2655C	0.0	0.0	0.0	0.0	0.0	0.0	REP promoter window
+mut_win_v1_c3_junction_T1045C	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_T1073C	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_C1064T	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_A1109T	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_A1080G	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_T1068C	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_A1095G	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_C1061A	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction
+mut_win_v1_c3_junction_A1086G	0.0	0.0	0.0	0.0	0.0	0.0	V1-C3 junction

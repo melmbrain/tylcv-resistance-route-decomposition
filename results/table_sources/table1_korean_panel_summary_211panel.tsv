@@ -1,0 +1,7 @@
+Group	n isolates	Phenotype grouping	Headline route	Accession-backed n	Local ID n	Source summary
+KG1	32	wild-like reference	wild_like	32	0	accession-backed Korean full genomes
+KG2	18	wild-like reference	wild_like	18	0	accession-backed Korean full genomes
+KG3	33	escape-associated	KG3_like	8	25	mixed accession-backed and local identifiers
+KG4	44	escape-associated	KG46_REC_like	1	43	mixed accession-backed and local identifiers
+KG5	62	escape-associated	KG46_REC_like	61	1	mixed accession-backed and local identifiers
+REC	22	escape-associated	KG46_REC_like	7	15	mixed accession-backed and local identifiers

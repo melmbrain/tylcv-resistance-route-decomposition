@@ -1,0 +1,195 @@
+Group	Record ID	Description	Source file	Phenotype	Accession status
+KG1	KF225312.1	KF225312.1 Tomato yellow leaf curl virus isolate Korea, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	AB636411.1	AB636411.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-CJ-Ljs	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	AB636409.1	AB636409.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-GJ	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HQ260984.1	HQ260984.1 Tomato yellow leaf curl virus isolate TYLCV-CW, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	KY111368.1	KY111368.1 Tomato yellow leaf curl virus, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM130912.1	HM130912.1 Tomato yellow leaf curl virus isolate Masan, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	GU325634.1	GU325634.1 Tomato yellow leaf curl virus isolate Bos, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	GQ141873.1	GQ141873.1 Tomato yellow leaf curl virus isolate Bus, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN680149.1	JN680149.1 Tomato yellow leaf curl virus isolate Goseong, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JX961667.1	JX961667.1 Tomato yellow leaf curl virus isolate Hwasun29, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JX961666.1	JX961666.1 Tomato yellow leaf curl virus isolate Ganghwa2, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JX961665.1	JX961665.1 Tomato yellow leaf curl virus isolate Cheongwon2, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JQ013091.1	JQ013091.1 Tomato yellow leaf curl virus isolate Gj, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JQ013090.1	JQ013090.1 Tomato yellow leaf curl virus isolate Gh, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JQ013089.1	JQ013089.1 Tomato yellow leaf curl virus isolate To, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183880.1	JN183880.1 Tomato yellow leaf curl virus isolate Andong 2, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183879.1	JN183879.1 Tomato yellow leaf curl virus isolate Andong 1, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183876.1	JN183876.1 Tomato yellow leaf curl virus isolate Damyang 38, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183875.1	JN183875.1 Tomato yellow leaf curl virus isolate Damyang 34, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183874.1	JN183874.1 Tomato yellow leaf curl virus isolate Damyon 17, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183873.1	JN183873.1 Tomato yellow leaf curl virus isolate Damyang 1, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN183872.1	JN183872.1 Tomato yellow leaf curl virus isolate Damyang 43, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	JN680150.1	JN680150.1 Tomato yellow leaf curl virus isolate Haenam, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856919.1	HM856919.1 Tomato yellow leaf curl virus isolate Uiseong 41, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856917.1	HM856917.1 Tomato yellow leaf curl virus isolate Jangheung 44, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856915.1	HM856915.1 Tomato yellow leaf curl virus isolate Gyeongju 52, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856914.1	HM856914.1 Tomato yellow leaf curl virus isolate Gwangyang 6, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856913.1	HM856913.1 Tomato yellow leaf curl virus isolate Gwangju 30, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856912.1	HM856912.1 Tomato yellow leaf curl virus isolate Gunwi 19, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856911.1	HM856911.1 Tomato yellow leaf curl virus isolate Goseong 21, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856909.1	HM856909.1 Tomato yellow leaf curl virus isolate Busan 8, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG1	HM856873.1	HM856873.1 Tomato yellow leaf curl virus isolate Samcheonpo 1, complete genome	TYLCV Full genome KG1.txt	wild_type	accession_backed
+KG2	AB669434.1	AB669434.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-CC	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	AB636412.1	AB636412.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-CJ-Kdo	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	AB636410.1	AB636410.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-CJ-cgh	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	AB636264.1	AB636264.1 Tomato yellow leaf curl virus DNA, complete genome, strain: TYLCV-YS	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	HM130914.1	HM130914.1 Tomato yellow leaf curl virus isolate Jeju, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	HM130913.1	HM130913.1 Tomato yellow leaf curl virus isolate Jeonju, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	GU325633.1	GU325633.1 Tomato yellow leaf curl virus isolate Jeju, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	GU325632.1	GU325632.1 Tomato yellow leaf curl virus isolate Nons, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	JX961669.1	JX961669.1 Tomato yellow leaf curl virus isolate Seongnam1-1, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	JX961668.1	JX961668.1 Tomato yellow leaf curl virus isolate Pyeongtaek1, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	JN183878.1	JN183878.1 Tomato yellow leaf curl virus isolate Okcheon 1, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	JN183877.1	JN183877.1 Tomato yellow leaf curl virus isolate Gongju 49, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	AB613209.1	AB613209.1 Tomato yellow leaf curl virus DNA, complete genome, isolate: NS	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	AB613208.1	AB613208.1 Tomato yellow leaf curl virus DNA, complete genome, isolate: IS	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	HM856918.1	HM856918.1 Tomato yellow leaf curl virus isolate Nonsan 1, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	HM856916.1	HM856916.1 Tomato yellow leaf curl virus isolate Iksan 9, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG2	HM856910.1	HM856910.1 Tomato yellow leaf curl virus isolate Buyeo 12, complete genome	TYLCV full genome KG2.txt	wild_type	accession_backed
+KG3	KG3_D5	KG3_D5	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D14	KG3_D14	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D37	KG3_D37	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D30	KG3_D30	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D33	KG3_D33	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D34	KG3_D34	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D15	KG3_D15	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D16	KG3_D16	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D17	KG3_D17	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D24	KG3_D24	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D26	KG3_D26	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D40	KG3_D40	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D35	KG3_D35	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_D31	KG3_D31	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP12	KG3_IP12	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP13	KG3_IP13	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_16IP	KG3_16IP	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP19	KG3_IP19	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP22	KG3_IP22	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP23	KG3_IP23	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP24	KG3_IP24	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP25	KG3_IP25	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP27	KG3_IP27	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_IP57	KG3_IP57	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_TK49	KG3_TK49	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG3	KG3_TK16	KG3_TK16	1_TYLCV 2021-2023 KG3_sequence1-26.doc	mutant_escape	local_project_id
+KG4	KG4_D29	KG4_D29	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D39	KG4_D39	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D23	KG4_D23	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D6	KG4_D6	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D3	KG4_D3	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D21	KG4_D21	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D12	KG4_D12	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D10	KG4_D10	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D7	KG4_D7	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D8	KG4_D8	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D19	KG4_D19	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_D32	KG4_D32	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP15	KG4_IP15	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP18	KG4_IP18	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP29	KG4_IP29	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP30	KG4_IP30	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP33	KG4_IP33	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP35	KG4_IP35	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP36	KG4_IP36	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP38	KG4_IP38	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP39	KG4_IP39	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP40	KG4_IP40	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP42	KG4_IP42	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP43	KG4_IP43	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP44	KG4_IP44	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP58	KG4_IP58	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP59	KG4_IP59	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_IP71	KG4_IP71	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK4	KG4_TK4	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK5	KG4_TK5	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK15	KG4_TK15	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK17	KG4_TK17	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK18	KG4_TK18	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK25	KG4_TK25	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK26	KG4_TK26	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK27	KG4_TK27	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK28	KG4_TK28	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK39	KG4_TK39	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK40	KG4_TK40	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK41	KG4_TK41	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK44	KG4_TK44	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK43	KG4_TK43	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG4	KG4_TK44_2	KG4_TK44_2	2_TYLCV 2021-2023 KG4_sequence1-43.doc	mutant_escape	local_project_id
+KG5	KG5_ON982202.1	KG5_ON982202.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_ON982203.1	KG5_ON982203.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_ON982204.1	KG5_ON982204.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644918.1	KG5_OR644918.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644919.1	KG5_OR644919.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644920.1	KG5_OR644920.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644921.1	KG5_OR644921.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644922.1	KG5_OR644922.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644923.1	KG5_OR644923.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_OR644925.1	KG5_OR644925.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_PP179283.1	KG5_PP179283.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_PP179286.1	KG5_PP179286.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG5	KG5_PP179287.1	KG5_PP179287.1	3_TYLCV 2021-2023 KG5_sequence1-13.doc	mutant_escape	accession_backed
+KG6	KG6_ON982201.1	KG6_ON982201.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982205.1	KG6_ON982205.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982206.1	KG6_ON982206.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982207.1	KG6_ON982207.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982208.1	KG6_ON982208.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982209.1	KG6_ON982209.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982210.1	KG6_ON982210.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982211.1	KG6_ON982211.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982212.1	KG6_ON982212.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982213.1	KG6_ON982213.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_ON982214.1	KG6_ON982214.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644913.1	KG6_OR644913.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644914.1	KG6_OR644914.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644915.1	KG6_OR644915.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644916.1	KG6_OR644916.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644917.1	KG6_OR644917.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644924.1	KG6_OR644924.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644926.1	KG6_OR644926.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644927.1	KG6_OR644927.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644928.1	KG6_OR644928.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644929.1	KG6_OR644929.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644930.1	KG6_OR644930.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644931.1	KG6_OR644931.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644932.1	KG6_OR644932.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644933.1	KG6_OR644933.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644934.1	KG6_OR644934.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644935.1	KG6_OR644935.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644936.1	KG6_OR644936.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644937.1	KG6_OR644937.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644938.1	KG6_OR644938.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644939.1	KG6_OR644939.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644940.1	KG6_OR644940.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644941.1	KG6_OR644941.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_OR644942.1	KG6_OR644942.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179273.1	KG6_PP179273.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_TK7	KG6_TK7	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	local_project_id
+KG6	KG6_PP179275.1	KG6_PP179275.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179276.1	KG6_PP179276.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179277.1	KG6_PP179277.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179278.1	KG6_PP179278.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179279.1	KG6_PP179279.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179280.1	KG6_PP179280.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179281.1	KG6_PP179281.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179282.1	KG6_PP179282.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179284.1	KG6_PP179284.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179285.1	KG6_PP179285.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179288.1	KG6_PP179288.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+KG6	KG6_PP179289.1	KG6_PP179289.1	4_TYLCV 2021-2023 KG6_sequence1-48.doc	mutant_escape	accession_backed
+REC	rec_IP5	rec_IP5	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_IP11	rec_IP11	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_IP60	rec_IP60	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_IP61	rec_IP61	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_IP62	rec_IP62	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_IP63	rec_IP63	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK3	rec_TK3	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK6	rec_TK6	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK33	rec_TK33	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK35	rec_TK35	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK36	rec_TK36	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK37	rec_TK37	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK45	rec_TK45	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK46	rec_TK46	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
+REC	rec_TK48	rec_TK48	5_TYLCV 2021-2023 Recombinant TYLCV sequence1-15.doc	recombinant_escape	local_project_id
